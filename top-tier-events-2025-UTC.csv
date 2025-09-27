@@ -1,0 +1,985 @@
+Id,Start,Name,Impact,Currency
+86c9c3db-29d9-4276-8488-344fdcbf54ad,2025-01-02 09:45:00,RatingDog Manufacturing PMI,HIGH,CNY
+2362f475-4325-4fee-92aa-545af8fb2198,2025-01-03 23:00:00,ISM Manufacturing PMI,HIGH,USD
+7238c945-1612-486b-ba81-2dbcb5a21216,2025-01-06 09:45:00,RatingDog Services PMI,HIGH,CNY
+251e964c-aa01-413f-aad7-e67d9b1f3433,2025-01-06 21:00:00,Consumer Price Index (MoM),HIGH,EUR
+ace7451a-4e16-412d-a3fd-ecf3c1aeb78d,2025-01-06 21:00:00,Consumer Price Index (YoY),HIGH,EUR
+9b5150b9-1d21-4531-b5bb-c0d371bd38f4,2025-01-06 21:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+9b0eaf9c-9da3-4636-b1eb-ecaea0f54b68,2025-01-07 15:30:00,Consumer Price Index (YoY),HIGH,CHF
+fc8b260a-3b1d-4691-b00b-8a40ca8f612a,2025-01-07 18:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+16a60859-d952-412e-aed7-e67953fc5fed,2025-01-07 18:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+e587283c-2c29-40a2-937e-926e4d17c8b0,2025-01-07 18:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+5eb8bf85-5655-4e8e-b5a4-4eb748189044,2025-01-07 18:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+105499e3-35e1-40df-98bc-38890c27962b,2025-01-07 23:00:00,ISM Services PMI,HIGH,USD
+cc793032-88b8-41e6-b80b-9ef40a3f2f05,2025-01-08 08:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+b72997e2-cf72-4ead-b1bc-ea2d3f0e70ad,2025-01-08 15:00:00,Retail Sales (YoY),HIGH,EUR
+3ac0b877-9747-4cb6-a0d1-4f091c8dd307,2025-01-08 21:15:00,ADP Employment Change,HIGH,USD
+d301ffa4-1fe0-4d34-ad52-e43bd9b78e01,2025-01-09 03:00:00,FOMC Minutes,HIGH,USD
+716a5ede-3045-42d4-8be6-21a2fc9b1b37,2025-01-09 08:00:00,National Day of Mourning,HIGH,USD
+bf1003fe-b6e8-4893-be04-c0995604c3db,2025-01-09 08:30:00,Retail Sales s.a. (MoM),HIGH,AUD
+523a95d9-77fe-4bf9-9bbb-1ca70f772dda,2025-01-09 08:30:00,Trade Balance (MoM),HIGH,AUD
+b5a08a20-d121-4136-9a75-8ab299d78ba6,2025-01-09 09:30:00,Consumer Price Index (YoY),HIGH,CNY
+25f9f745-460c-42b5-a83e-7c1d20123e44,2025-01-09 18:00:00,Retail Sales (YoY),HIGH,EUR
+b4bd2dfd-678a-47ce-8098-fc395f2e8504,2025-01-10 21:30:00,Net Change in Employment,HIGH,CAD
+182c53d6-e284-4dad-95d0-7c46e0f342ff,2025-01-10 21:30:00,Unemployment Rate,HIGH,CAD
+430ba484-20ec-4365-94d3-38edfdc4863b,2025-01-10 21:30:00,Average Hourly Earnings (MoM),HIGH,USD
+36657061-3131-4ea8-afd4-266bc09a2dde,2025-01-10 21:30:00,Average Hourly Earnings (YoY),HIGH,USD
+c5140cfb-069d-48c5-9659-8fa5ccf797fa,2025-01-10 21:30:00,Nonfarm Payrolls,HIGH,USD
+720050da-55c0-460c-bbb3-be95a588b545,2025-01-10 23:00:00,Michigan Consumer Sentiment Index,HIGH,USD
+1c83b11f-b501-45a4-8c30-e5fc43321145,2025-01-14 21:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
+ca2090ac-0c88-49ee-b737-e04a1983c9b0,2025-01-15 15:00:00,Consumer Price Index (MoM),HIGH,GBP
+0a869971-8692-43b1-acc3-377a7a556054,2025-01-15 15:00:00,Consumer Price Index (YoY),HIGH,GBP
+ee72f848-0737-44c0-a70a-ee05fe9e2210,2025-01-15 15:00:00,Core Consumer Price Index (YoY),HIGH,GBP
+7c7849c7-da50-4ee9-8012-1adef44a424c,2025-01-15 21:30:00,Consumer Price Index (MoM),HIGH,USD
+c1ea5175-853e-416f-b55a-75b68467138f,2025-01-15 21:30:00,Consumer Price Index (YoY),HIGH,USD
+de242adf-ebaf-45ba-a815-042008e5e770,2025-01-15 21:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD
+047a9c07-5515-4e0e-b918-105687befb95,2025-01-15 21:30:00,Consumer Price Index ex Food & Energy (YoY),HIGH,USD
+a176a94e-3f45-4eb3-a035-891632fced10,2025-01-16 08:30:00,Employment Change s.a.,HIGH,AUD
+5a67b5e7-9a5c-4fd2-bc0a-3f529ba219e5,2025-01-16 08:30:00,Unemployment Rate s.a.,HIGH,AUD
+40e16e65-cc29-4a93-a842-057b59b4b3d4,2025-01-16 15:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+a7ed3626-36c4-4c71-938a-2f39940dd46d,2025-01-16 21:30:00,Retail Sales (MoM),HIGH,USD
+79026add-6b5a-4b5d-8be4-39407e765b44,2025-01-16 21:30:00,Retail Sales Control Group,HIGH,USD
+2e33bc34-6069-4581-8e43-728e3bebdfd7,2025-01-17 10:00:00,Gross Domestic Product (QoQ),HIGH,CNY
+b9c51d68-dbd3-4640-8d98-fa45c726fe89,2025-01-17 10:00:00,Gross Domestic Product (YoY),HIGH,CNY
+7c0a60b7-a822-4efd-8d68-76c88fdeed1f,2025-01-17 10:00:00,Industrial Production (YoY),HIGH,CNY
+50fcb872-0b44-4430-accb-aeabb49a1f89,2025-01-17 10:00:00,Retail Sales (YoY),HIGH,CNY
+ad8a5597-0354-4264-b95f-cb16b384b708,2025-01-17 15:00:00,Retail Sales (MoM),HIGH,GBP
+8953c4c6-80a0-4260-8738-3986b18514d1,2025-01-18 01:00:00,BoE's Governor Bailey speech,HIGH,GBP
+8edb73a2-f219-4fa4-b682-5b70590fcf9d,2025-01-21 00:40:00,Presidential Inauguration,HIGH,USD
+a0476071-0d47-4b41-97c3-21c9bb12ed26,2025-01-21 15:00:00,Claimant Count Change,HIGH,GBP
+b2cda064-c598-4371-8632-9c1a34943e52,2025-01-21 15:00:00,Employment Change (3M),HIGH,GBP
+e6c373b5-b54a-4a1a-811c-86c4def39347,2025-01-21 15:00:00,ILO Unemployment Rate (3M),HIGH,GBP
+8c145eaa-eb41-4466-af1b-5d2053455cc7,2025-01-21 21:30:00,BoC Consumer Price Index Core (YoY),HIGH,CAD
+4e7f4e69-6215-4475-b007-dda1058bf95c,2025-01-21 21:30:00,Consumer Price Index (YoY),HIGH,CAD
+b33873ae-2139-4056-aa12-9b811dd0a879,2025-01-22 05:45:00,Consumer Price Index (QoQ),HIGH,NZD
+ab9a18cd-8a45-41ff-8d19-52672aee12b4,2025-01-22 05:45:00,Consumer Price Index (YoY),HIGH,NZD
+44954615-1d3c-4773-bb18-3eec29d0c481,2025-01-22 23:15:00,ECB's President Lagarde speech,HIGH,EUR
+3d974595-2421-4b79-a79f-3574cfa773a8,2025-01-24 00:00:00,President Trump speech,HIGH,USD
+b73761c2-e579-4886-bbf8-cfc0dc97d302,2025-01-24 11:23:00,BoJ Monetary Policy Statement,HIGH,JPY
+dab98628-1c08-426d-80c0-af937856a124,2025-01-24 11:23:28,BoJ Interest Rate Decision,HIGH,JPY
+045df81c-784d-42db-bb1a-3a0aee5e7b79,2025-01-24 14:30:00,BoJ Press Conference,HIGH,JPY
+8cc46ef2-8de4-471c-9ab3-265824460ef1,2025-01-24 16:30:00,HCOB Composite PMI,HIGH,EUR
+3db1aad9-6a8c-4709-ae3d-255a2adcbe18,2025-01-24 16:30:00,HCOB Manufacturing PMI,HIGH,EUR
+5c125af5-76f8-45ce-8466-abd97517572b,2025-01-24 16:30:00,HCOB Services PMI,HIGH,EUR
+5d5ad544-6601-4723-b423-a5d3fc328ce6,2025-01-24 17:00:00,HCOB Composite PMI,HIGH,EUR
+fcd47f00-852d-4883-9462-03eb0ebe75b4,2025-01-24 17:00:00,HCOB Manufacturing PMI,HIGH,EUR
+147c75aa-c826-4034-9142-d308a8e936c6,2025-01-24 17:00:00,HCOB Services PMI,HIGH,EUR
+57e9ead2-9e81-43fb-b35c-20a51fde522b,2025-01-24 17:30:00,S&P Global Composite PMI,HIGH,GBP
+98811b61-82de-468c-b3c2-43460a244953,2025-01-24 17:30:00,S&P Global Manufacturing PMI,HIGH,GBP
+fde331ab-c528-4b60-b872-e45e4ec291b4,2025-01-24 17:30:00,S&P Global Services PMI,HIGH,GBP
+5b362709-c12c-420c-b860-dc21de4a516f,2025-01-24 18:00:00,ECB's President Lagarde speech,HIGH,EUR
+ab6df7fd-4e23-4a36-b42a-9331dc433ae5,2025-01-24 22:45:00,S&P Global Manufacturing PMI,HIGH,USD
+f04bf0b5-ac54-43d3-aa1f-531556e067d3,2025-01-24 22:45:00,S&P Global Services PMI,HIGH,USD
+1eeac644-65fe-4944-ba47-faf37fe9b066,2025-01-27 09:30:00,NBS Manufacturing PMI,HIGH,CNY
+e154ce11-b448-42aa-978f-14acc99f2fcd,2025-01-27 09:30:00,NBS Non-Manufacturing PMI,HIGH,CNY
+9cfadf8d-df19-459e-bb30-7ea254ea3920,2025-01-27 16:10:00,ECB's President Lagarde speech,HIGH,EUR
+5699e384-efc7-4dd0-9df7-304bcc560687,2025-01-28 17:00:00,ECB Bank Lending Survey,HIGH,EUR
+17abcb07-860e-4dcf-b546-43f1874b7ceb,2025-01-29 01:00:00,ECB's President Lagarde speech,HIGH,EUR
+880ba55d-5175-4513-96f8-e424d4386ac5,2025-01-29 08:30:00,Consumer Price Index (QoQ),HIGH,AUD
+92176aac-f2ad-44ef-b275-e3f0ff1028ff,2025-01-29 08:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+0a0c96be-5ef6-4257-97c4-ab69bc626b53,2025-01-29 08:30:00,RBA Trimmed Mean CPI (QoQ),HIGH,AUD
+be0de410-3905-485e-ac2c-21aba65f87c6,2025-01-29 08:30:00,RBA Trimmed Mean CPI (YoY),HIGH,AUD
+e0bf5d62-7073-41ff-904a-5a50c75af258,2025-01-29 22:15:00,BoE's Governor Bailey speech,HIGH,GBP
+5a253199-0248-4614-81b0-06727fa0fb6f,2025-01-29 22:45:00,BoC Interest Rate Decision,HIGH,CAD
+310ac4e3-3ea6-4ebe-9d8d-445b23eed4a7,2025-01-29 22:45:00,BoC Monetary Policy Report,HIGH,CAD
+b56ec9b2-17ff-4168-bfc3-2a357c2fc47a,2025-01-29 22:45:00,BoC Monetary Policy Statement,HIGH,CAD
+b571e7aa-f41c-413a-bfd9-4b0e565366c6,2025-01-29 23:30:00,BoC Press Conference,HIGH,CAD
+5bd5b78a-772f-4e9c-ae01-754e80d70ebf,2025-01-30 03:00:00,Fed Interest Rate Decision,HIGH,USD
+d03b9ba6-6cc5-4b75-b58a-04d204682cd8,2025-01-30 03:00:00,Fed Monetary Policy Statement,HIGH,USD
+10eede05-8103-4117-9661-5ba7aef1ea61,2025-01-30 03:30:00,FOMC Press Conference,HIGH,USD
+1ad5be95-a41a-40d6-a8f1-51f06936cef0,2025-01-30 17:00:00,Gross Domestic Product (QoQ),HIGH,EUR
+5c93e22a-c18e-4ac2-8cc2-e7087adec3d3,2025-01-30 17:00:00,Gross Domestic Product (YoY),HIGH,EUR
+f5ba1f35-1987-4892-86b8-70225e377bcd,2025-01-30 18:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR
+00fbcaa7-36b6-4dd7-8361-beda362d6656,2025-01-30 18:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR
+9d3915f8-e301-4aac-8074-e23fa54deddb,2025-01-30 21:15:00,ECB Main Refinancing Operations Rate,HIGH,EUR
+373f20bb-9439-49d3-ab9b-dfca85581ad3,2025-01-30 21:15:00,ECB Monetary Policy Statement,HIGH,EUR
+71014c59-cfcc-44f2-9ecd-bc51a49d8284,2025-01-30 21:15:00,ECB Rate On Deposit Facility,HIGH,EUR
+f02bcc74-dd17-4b6f-8c96-7db4679b4021,2025-01-30 21:30:00,Gross Domestic Product Annualized,HIGH,USD
+d30e3f06-aca0-4268-aae3-03adcd893f85,2025-01-30 21:45:00,ECB Press Conference,HIGH,EUR
+abc03676-1dea-4010-97df-bbe1fee6a8a9,2025-01-31 07:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+d37ca98d-c474-4b2d-876c-ac895040e9e0,2025-01-31 07:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+3f539d0d-a669-48e8-8ae1-37ab4a6d32b4,2025-01-31 15:00:00,Retail Sales (YoY),HIGH,EUR
+b48aa6ef-1986-4c5f-b362-e61d041ffbbc,2025-01-31 21:00:00,Consumer Price Index (MoM),HIGH,EUR
+a0d3330a-6f8c-4ebb-b1d1-168b2c2c29ad,2025-01-31 21:00:00,Consumer Price Index (YoY),HIGH,EUR
+2d56a8d8-e03c-4a36-a740-10d5e642de78,2025-01-31 21:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+a8898772-6d1b-464e-a053-3b387754c4df,2025-01-31 21:30:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD
+e8781fc8-61dc-45ea-ba7e-57ff06433346,2025-01-31 21:30:00,Core Personal Consumption Expenditures - Price Index (YoY),HIGH,USD
+d362a9b6-f4c9-4128-a042-10068723d5c2,2025-02-03 08:30:00,Retail Sales s.a. (MoM),HIGH,AUD
+1b99eec4-5d08-4f7c-be28-25cc6249e8b9,2025-02-03 09:45:00,RatingDog Manufacturing PMI,HIGH,CNY
+1dae9210-6498-4e82-92cc-b32f160472e1,2025-02-03 18:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+86e1d559-ef70-491f-adc0-4752d4baf90a,2025-02-03 18:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+b447e68e-908b-4d79-9260-ca0dad317847,2025-02-03 18:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+f3e0432b-a75c-44a6-96e8-3c1cc27ea6e7,2025-02-03 18:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+b33dbfca-6bfc-4ad2-bbf0-b06691b68f31,2025-02-03 23:00:00,ISM Manufacturing PMI,HIGH,USD
+f043d477-10f8-4ebf-af64-d72b5c257574,2025-02-05 05:45:00,Employment Change,HIGH,NZD
+fdd89238-ef21-4ea2-a946-01c95e28990d,2025-02-05 05:45:00,Unemployment Rate,HIGH,NZD
+d00f6a5e-4a66-4d38-8593-a726e2f4e418,2025-02-05 09:45:00,RatingDog Services PMI,HIGH,CNY
+c46434ec-d0e3-4676-ba99-08432dadbd58,2025-02-05 21:15:00,ADP Employment Change,HIGH,USD
+e70982a0-b8a9-4249-8e4b-ec34171f092e,2025-02-05 23:00:00,ISM Services PMI,HIGH,USD
+c7715395-8574-4f41-a2b6-d28c501b4b79,2025-02-06 08:30:00,Trade Balance (MoM),HIGH,AUD
+ad95b418-e454-4410-8ff6-5a8a61ce843c,2025-02-06 18:00:00,Retail Sales (YoY),HIGH,EUR
+8abf7554-7f73-4845-b428-329ad24a87ec,2025-02-06 20:00:00,BoE Interest Rate Decision,HIGH,GBP
+32c5a3a1-4327-4cc8-a992-2438a76ee6c9,2025-02-06 20:00:00,BoE Minutes,HIGH,GBP
+6bd1a7e9-347c-4c6e-9df7-ceb4e069d35e,2025-02-06 20:00:00,BoE Monetary Policy Report,HIGH,GBP
+9d4f59f4-e3ec-4e1f-a902-96e6527a4eb8,2025-02-06 20:00:00,BoE Monetary Policy Summary,HIGH,GBP
+69da35ab-cc62-4036-ab62-6d2817617e2f,2025-02-06 20:00:00,BoE MPC Vote Rate Cut,HIGH,GBP
+a7a98548-d7ad-46f8-8c63-57a30495f0f9,2025-02-06 20:00:00,BoE MPC Vote Rate Hike,HIGH,GBP
+a1cf7307-b10f-4d12-8cfd-6e6c7b613b60,2025-02-06 20:00:00,BoE MPC Vote Rate Unchanged,HIGH,GBP
+9f8f4477-2096-40f0-96f7-0f7b1467a1d1,2025-02-06 20:30:00,BoE's Governor Bailey speech,HIGH,GBP
+e57fdc58-c091-4ed8-a8f1-e12ddcf5aaef,2025-02-07 06:00:00,BoC's Governor Macklem speech,HIGH,CAD
+018148c8-f7ea-4e00-bee7-74eca1315ede,2025-02-07 21:30:00,Net Change in Employment,HIGH,CAD
+1cc42438-ba5a-49ae-864d-f4119abad265,2025-02-07 21:30:00,Unemployment Rate,HIGH,CAD
+a9148df7-5865-4b1d-8c17-291b925b35c1,2025-02-07 21:30:00,Average Hourly Earnings (MoM),HIGH,USD
+ffb3f059-5dc5-42ca-a114-abcbcfcad1d2,2025-02-07 21:30:00,Average Hourly Earnings (YoY),HIGH,USD
+c06364ad-b7e3-4a6e-9163-be73d320fba9,2025-02-07 21:30:00,Nonfarm Payrolls,HIGH,USD
+839655a8-eabb-4e72-8ddb-84972c8597a5,2025-02-07 23:00:00,Michigan Consumer Sentiment Index,HIGH,USD
+99a32418-5b0a-4f35-be3e-165f8b0d3bf5,2025-02-09 09:30:00,Consumer Price Index (YoY),HIGH,CNY
+2b84704e-0189-4ea5-8c7f-bce6ae561e1d,2025-02-11 00:15:00,ECB's President Lagarde speech,HIGH,EUR
+f72c9a2e-be95-4bce-ba10-574ee1cc0350,2025-02-11 20:15:00,BoE's Governor Bailey speech,HIGH,GBP
+a7923841-9267-41eb-b8c5-9cbcea061f6b,2025-02-11 23:00:00,Fed's Chair Powell testifies,HIGH,USD
+22eb7c21-8641-462d-b6c0-bd32b0bcd651,2025-02-12 21:30:00,Consumer Price Index (MoM),HIGH,USD
+7d96edfb-1b2f-4138-8d19-f0be6e7340dc,2025-02-12 21:30:00,Consumer Price Index (YoY),HIGH,USD
+da0fd15b-e90f-4e6a-a90b-c9d9b315bef6,2025-02-12 21:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD
+c4300dcd-e8be-48e1-b46a-e1ec475f75d2,2025-02-12 21:30:00,Consumer Price Index ex Food & Energy (YoY),HIGH,USD
+a5503222-73a0-4bcc-8025-17c5b3891d77,2025-02-12 23:00:00,Fed's Chair Powell testifies,HIGH,USD
+c8757545-e3e5-4e18-976e-8624e054df2f,2025-02-13 10:00:00,RBNZ Inflation Expectations (QoQ),HIGH,NZD
+ba9413c7-5b5b-4795-a5ff-90ae28f2d811,2025-02-13 15:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+b43e6910-7982-43ca-9d9b-6659eb7142b9,2025-02-13 15:00:00,Gross Domestic Product (QoQ),HIGH,GBP
+d9377db2-5a90-4b6f-a5cb-a76cceec4bef,2025-02-13 15:00:00,Gross Domestic Product (YoY),HIGH,GBP
+f17fba4b-909d-46df-9cbd-d4dfff3507d2,2025-02-13 15:30:00,Consumer Price Index (YoY),HIGH,CHF
+5b5089fb-3e37-4898-8ce8-51ff0287368d,2025-02-13 21:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
+f355e746-7cbc-4e7b-8ed4-833b7cc317d7,2025-02-14 18:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR
+9898e8a6-1f4b-4c9d-91a1-a75a3af45437,2025-02-14 18:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR
+57082dab-bdd0-4eb3-94ad-d688081c0063,2025-02-14 21:30:00,Retail Sales (MoM),HIGH,USD
+79a19d18-b4a6-42fc-a50d-a5ce25313657,2025-02-14 21:30:00,Retail Sales Control Group,HIGH,USD
+e66c35f3-5d1f-45fb-a4dc-6b1643467c91,2025-02-17 07:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+71bf18ef-d110-47be-a23a-a3c144a53c1b,2025-02-18 11:30:00,RBA Interest Rate Decision,HIGH,AUD
+3c6072cf-4ab8-4650-b28d-e22a5971dd6a,2025-02-18 11:30:00,RBA Monetary Policy Statement,HIGH,AUD
+3af26193-0c4b-4583-8853-70df429d3770,2025-02-18 11:30:00,RBA Rate Statement,HIGH,AUD
+aa6bffec-07d5-4dd4-8749-f7770a4a0d57,2025-02-18 12:30:00,RBA Press Conference,HIGH,AUD
+f6f2641f-9dca-4e2e-adc9-b5d225554fd6,2025-02-18 15:00:00,Claimant Count Change,HIGH,GBP
+17a89ff0-5a4c-48a1-b00c-4d99af559ffa,2025-02-18 15:00:00,Employment Change (3M),HIGH,GBP
+62047f2f-77f4-4bc0-ab53-f9c86a9c8ee3,2025-02-18 15:00:00,ILO Unemployment Rate (3M),HIGH,GBP
+a3af06f8-31b7-41d4-b0b4-0427d5a17044,2025-02-18 17:30:00,BoE's Governor Bailey speech,HIGH,GBP
+55498144-d6f8-4120-99e7-dba80269d84b,2025-02-18 21:30:00,BoC Consumer Price Index Core (YoY),HIGH,CAD
+76018b4c-f5d9-4d87-97aa-57cb4f6b2e39,2025-02-18 21:30:00,Consumer Price Index (YoY),HIGH,CAD
+33702646-b82b-4807-ad40-a38521800d12,2025-02-19 09:00:00,RBNZ Interest Rate Decision,HIGH,NZD
+9047f22c-aa1e-4a27-b1cc-1bea32209f30,2025-02-19 09:00:00,RBNZ Monetary Policy Review,HIGH,NZD
+4781ccdb-8fd0-4d27-b85e-d2833b4335ae,2025-02-19 10:00:00,RBNZ Press Conference,HIGH,NZD
+a76a5e1c-0239-445d-b1ef-bc4e1703f97c,2025-02-19 15:00:00,Consumer Price Index (MoM),HIGH,GBP
+0580856b-bfd1-4390-9594-46468de51df0,2025-02-19 15:00:00,Consumer Price Index (YoY),HIGH,GBP
+ff94e6a7-12de-447c-9b47-9b2ba831856d,2025-02-19 15:00:00,Core Consumer Price Index (YoY),HIGH,GBP
+c88c84a6-8b05-4971-b2a2-f7cda0c2af0b,2025-02-20 03:00:00,FOMC Minutes,HIGH,USD
+f8219ad3-8f05-46dd-9f9c-2454cefad0dd,2025-02-20 08:30:00,Employment Change s.a.,HIGH,AUD
+e3f89666-0d3e-4866-b3a9-fddc31c13122,2025-02-20 08:30:00,Unemployment Rate s.a.,HIGH,AUD
+1de0e3e1-f832-40b1-881d-75ee91622a69,2025-02-21 06:30:00,RBA Governor Bullock speech,HIGH,AUD
+f63a7dab-d09c-4e4a-9cc5-ec497d9715dc,2025-02-21 15:00:00,Retail Sales (MoM),HIGH,GBP
+774c1541-45d1-4ffe-b9fc-cafbc399cf49,2025-02-21 16:30:00,HCOB Composite PMI,HIGH,EUR
+034062e9-99f7-4b29-86ff-bb60704957a9,2025-02-21 16:30:00,HCOB Manufacturing PMI,HIGH,EUR
+7ba1aa61-e906-4f96-9b7e-0863cbaf9b74,2025-02-21 16:30:00,HCOB Services PMI,HIGH,EUR
+1041a607-3309-4a32-b75d-44d6d77c3883,2025-02-21 17:00:00,HCOB Composite PMI,HIGH,EUR
+9fa595de-ccfe-413a-8def-f18e8d093d31,2025-02-21 17:00:00,HCOB Manufacturing PMI,HIGH,EUR
+9be11cf0-1d13-41e1-821e-380ccb87b981,2025-02-21 17:00:00,HCOB Services PMI,HIGH,EUR
+4c80e171-9dc8-4e99-88b6-fbe9c81a8f74,2025-02-21 17:30:00,S&P Global Composite PMI,HIGH,GBP
+b78d9da5-f1d1-4a81-bf57-e45eb7dd1594,2025-02-21 17:30:00,S&P Global Manufacturing PMI,HIGH,GBP
+ef5dc382-614f-400b-b4ea-9703105591f6,2025-02-21 17:30:00,S&P Global Services PMI,HIGH,GBP
+c47133da-844f-4c66-a9bb-cfb7bd6390c9,2025-02-21 22:45:00,S&P Global Manufacturing PMI,HIGH,USD
+4a9d519a-6271-4c3f-b31f-367e0952de47,2025-02-21 22:45:00,S&P Global Services PMI,HIGH,USD
+bab12ed9-2aeb-4ac3-82a8-cca7c61c3d73,2025-02-22 03:10:00,BoC's Governor Macklem speech,HIGH,CAD
+f2a40bc1-21f6-4d10-990a-5eee370d11c5,2025-02-23 08:00:00,Federal Election,HIGH,EUR
+87ae102d-db11-43d9-b315-6d9fad8d05a5,2025-02-24 05:45:00,Retail Sales (QoQ),HIGH,NZD
+8b277346-780c-47e6-bc1c-04d6734258fe,2025-02-25 02:00:00,President Trump speech,HIGH,USD
+f4961e3a-840d-477c-813f-48200aed1185,2025-02-26 08:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+e3866f85-f025-47eb-ab13-54ce60d13f2c,2025-02-27 00:00:00,President Trump speech,HIGH,USD
+1cefdba7-8861-4f3a-bb28-1d34748315e1,2025-02-27 16:00:00,Gross Domestic Product (QoQ),HIGH,CHF
+d9bdcd7a-1766-4b64-9c3b-8d379180c616,2025-02-27 21:30:00,Gross Domestic Product Annualized,HIGH,USD
+ac537633-a76c-4ea2-8c05-c8ce6d0e621d,2025-02-27 22:00:00,President Trump speech,HIGH,USD
+278a4843-a27b-4f5e-afc8-2062c474f1a3,2025-02-28 02:50:00,President Trump speech,HIGH,USD
+efbef429-948f-45c3-a7e3-416be0ad3f50,2025-02-28 07:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+6ec33285-bc7d-4761-84cb-a8fd787653b3,2025-02-28 07:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+54faee77-7850-4cf3-bb39-aff7b01efd5a,2025-02-28 15:00:00,Retail Sales (YoY),HIGH,EUR
+58b268c6-6f2b-413e-ab6d-45b1626726d9,2025-02-28 21:00:00,Consumer Price Index (MoM),HIGH,EUR
+d4c38012-3fa3-454e-8c28-c1ef83cd8568,2025-02-28 21:00:00,Consumer Price Index (YoY),HIGH,EUR
+e7b8a9e5-3de7-441f-925c-5205a573a825,2025-02-28 21:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+97fd5163-a90f-4778-8009-f3b720b08035,2025-02-28 21:30:00,Gross Domestic Product Annualized,HIGH,CAD
+aadbf56d-7260-44cb-93df-a139e0574ef4,2025-02-28 21:30:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD
+4074ffee-8346-4d8c-8b89-58508fd3329b,2025-02-28 21:30:00,Core Personal Consumption Expenditures - Price Index (YoY),HIGH,USD
+71cc1a09-1021-4402-906d-f3f1a30d8733,2025-03-01 02:00:00,President Trump speech,HIGH,USD
+f07da056-27ee-40ff-a00d-7b0db0863158,2025-03-01 09:30:00,NBS Manufacturing PMI,HIGH,CNY
+ceea621d-be41-4c69-b569-1896d1171aca,2025-03-01 09:30:00,NBS Non-Manufacturing PMI,HIGH,CNY
+437d51e0-b1df-4e73-8dce-21f4cb2c9d60,2025-03-03 09:45:00,RatingDog Manufacturing PMI,HIGH,CNY
+4b70ccd3-e508-4a14-b8be-73f8c4eda84a,2025-03-03 18:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+b5a9d1b9-b8f2-4204-bcec-4bf9c4ef5889,2025-03-03 18:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+fd3af50a-72b7-4e69-b7e2-854006cdf374,2025-03-03 18:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+57d1b4dd-bb9a-4164-bddb-c69b40314812,2025-03-03 18:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+23b6d1e8-407a-49cb-bef3-2f76f91f018b,2025-03-03 23:00:00,ISM Manufacturing PMI,HIGH,USD
+808b1564-39f5-45ca-bd73-4da1ff3d81e9,2025-03-04 08:30:00,RBA Meeting Minutes,HIGH,AUD
+8a49df82-3901-40d5-80d8-a283e10a799a,2025-03-04 08:30:00,Retail Sales s.a. (MoM),HIGH,AUD
+5dfb9882-24c6-44a8-831b-8a29824c9074,2025-03-05 08:30:00,Gross Domestic Product (QoQ),HIGH,AUD
+297667ed-4e96-4db1-97e6-62fce16ee930,2025-03-05 08:30:00,BoJ Governor Ueda speech,HIGH,JPY
+da290014-260e-4a08-ad59-a9f0015ae6e5,2025-03-05 09:45:00,RatingDog Services PMI,HIGH,CNY
+a5ab7cc1-934c-432b-aa8d-a86aa00d6679,2025-03-05 10:00:00,President Trump speech,HIGH,USD
+3ddc1938-91a8-48f4-8b7d-eeffbd824643,2025-03-05 15:30:00,Consumer Price Index (YoY),HIGH,CHF
+713adbae-6adc-423d-81f4-4a59daabc2b0,2025-03-05 21:15:00,ADP Employment Change,HIGH,USD
+8e0daf74-6dda-41f6-bc7e-3b8d0d1246cc,2025-03-05 22:30:00,BoE Monetary Policy Report Hearings,HIGH,GBP
+88a597c3-2e47-4eb3-afaa-a55f5f118f6f,2025-03-05 23:00:00,ISM Services PMI,HIGH,USD
+aebfcf98-d50d-4cb0-9632-7619bc22a33b,2025-03-06 08:30:00,Trade Balance (MoM),HIGH,AUD
+b9517d21-7217-4070-af0b-3b128706a981,2025-03-06 18:00:00,Retail Sales (YoY),HIGH,EUR
+1090e722-e85d-45f3-af9c-012ea195ebc3,2025-03-06 21:15:00,ECB Main Refinancing Operations Rate,HIGH,EUR
+3d8b6177-4395-4fbf-9f42-3de00f38f5f7,2025-03-06 21:15:00,ECB Monetary Policy Statement,HIGH,EUR
+96f43c0f-2b96-4db9-9de7-3520272a8e75,2025-03-06 21:15:00,ECB Rate On Deposit Facility,HIGH,EUR
+1f9170cf-e50b-4b8b-8fca-0242340fb016,2025-03-06 21:45:00,ECB Press Conference,HIGH,EUR
+5bd194ff-6558-4478-9bdb-7552259fbd00,2025-03-06 23:35:00,ECB's President Lagarde speech,HIGH,EUR
+111a8ad7-81d7-43e9-ae94-56217a4ee942,2025-03-07 17:30:00,ECB's President Lagarde speech,HIGH,EUR
+e0c354c1-9a26-4ece-a2e1-137592f470c8,2025-03-07 18:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR
+760bdb4a-d960-4618-8281-fc05aaf72eec,2025-03-07 18:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR
+98f4c563-1f86-4207-859d-47211cfc5011,2025-03-07 21:30:00,Net Change in Employment,HIGH,CAD
+e184af6a-265b-46d5-bcdf-b275ef6b1c6b,2025-03-07 21:30:00,Unemployment Rate,HIGH,CAD
+1e62a2ce-fa1d-4051-886a-045b8ffa6f98,2025-03-07 21:30:00,Average Hourly Earnings (MoM),HIGH,USD
+055c7f87-84ef-403a-bb32-9b0e6264a9c1,2025-03-07 21:30:00,Average Hourly Earnings (YoY),HIGH,USD
+c41049ba-1438-4580-b908-cf4f1cc3038e,2025-03-07 21:30:00,Nonfarm Payrolls,HIGH,USD
+38d67c3a-7e8a-4f61-bffc-16a41f3b76c2,2025-03-08 01:30:00,Fed's Chair Powell speech,HIGH,USD
+a0ee77ba-420d-4d85-a521-0dc2751fa092,2025-03-09 09:30:00,Consumer Price Index (YoY),HIGH,CNY
+0fcd087b-1dc3-4c71-8f25-33964eb84824,2025-03-11 07:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+537effaa-5f7b-486e-a8ad-76c41fb047eb,2025-03-12 16:45:00,ECB's President Lagarde speech,HIGH,EUR
+8f130fc0-2a5c-4fe6-b87c-76b29c4f087f,2025-03-12 20:30:00,Consumer Price Index (MoM),HIGH,USD
+29175010-d058-4796-9c99-a96a06417620,2025-03-12 20:30:00,Consumer Price Index (YoY),HIGH,USD
+79ccd3d5-bedd-4081-8b58-55ad563ecbbc,2025-03-12 20:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD
+e1171739-2014-4e97-8b40-0627e8f8b46b,2025-03-12 20:30:00,Consumer Price Index ex Food & Energy (YoY),HIGH,USD
+04043bba-3349-4a5a-9bfd-a0e559926367,2025-03-12 21:45:00,BoC Interest Rate Decision,HIGH,CAD
+e2b28db8-cdcc-494b-b305-e823d93e892f,2025-03-12 21:45:00,BoC Monetary Policy Statement,HIGH,CAD
+48456506-c5dd-4f19-a4c2-949182c9dfe0,2025-03-12 22:30:00,BoC Press Conference,HIGH,CAD
+3e6db202-9a90-41e1-8d8b-82c65f97b799,2025-03-13 20:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
+dbade843-5e64-40e5-8664-e56defe1673b,2025-03-14 15:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+35b848ac-bf23-4432-8157-ed50d874fbd8,2025-03-14 22:00:00,Michigan Consumer Sentiment Index,HIGH,USD
+dad121e4-fee5-4d9b-82d0-f4ecf11601de,2025-03-17 10:00:00,Industrial Production (YoY),HIGH,CNY
+5edeba14-3a9e-4bda-8519-2887ffe2bd9a,2025-03-17 10:00:00,Retail Sales (YoY),HIGH,CNY
+7af39cfc-5e15-4213-9c09-5027a9664ca2,2025-03-17 20:30:00,Retail Sales (MoM),HIGH,USD
+a833fe58-0168-4a43-85be-92c049030fdd,2025-03-17 20:30:00,Retail Sales Control Group,HIGH,USD
+4acbdca2-ae0a-4b65-9766-9dc7b36df76b,2025-03-17 22:00:00,ECB's President Lagarde speech,HIGH,EUR
+196d09f6-9bb9-4e24-a6ed-cf4b8b8a8c73,2025-03-18 20:30:00,BoC Consumer Price Index Core (YoY),HIGH,CAD
+9f74006f-4e96-4ee8-9f66-d5c5064cdf3a,2025-03-18 20:30:00,Consumer Price Index (YoY),HIGH,CAD
+b5041df5-708e-4c3b-b673-725696267fc6,2025-03-19 10:25:00,BoJ Monetary Policy Statement,HIGH,JPY
+9f8dd946-066d-4d18-92e5-b6d33a02921d,2025-03-19 10:25:27,BoJ Interest Rate Decision,HIGH,JPY
+ca2b9838-7f10-4d88-99de-daf4a81ccb9c,2025-03-19 14:30:00,BoJ Press Conference,HIGH,JPY
+a02543c0-7dae-4db2-9270-793995fb0f83,2025-03-20 02:00:00,Fed Interest Rate Decision,HIGH,USD
+f2a3c944-909b-455c-8d44-7cb34c7be5eb,2025-03-20 02:00:00,Fed Monetary Policy Statement,HIGH,USD
+10c4ed07-9183-4d96-ae6e-6853e404fec1,2025-03-20 02:00:00,FOMC Economic Projections,HIGH,USD
+6d8289c5-3b07-44a8-ac71-4ad6ffadfc2c,2025-03-20 02:00:00,Interest Rate Projections - 1st year,HIGH,USD
+ce112c28-e177-43bf-b249-a0613bc07fb6,2025-03-20 02:00:00,Interest Rate Projections - 2nd year,HIGH,USD
+25df6ec9-94f3-47c3-a91e-3452e2b2ee58,2025-03-20 02:00:00,Interest Rate Projections - Current,HIGH,USD
+32772c39-a893-414b-a78f-01e11af2bd36,2025-03-20 02:00:00,Interest Rate Projections - Longer,HIGH,USD
+89f9e00a-7094-4fda-8384-cde9cddadad2,2025-03-20 02:30:00,FOMC Press Conference,HIGH,USD
+5a4cc69d-0b34-45e5-ac04-095d926e96f0,2025-03-20 05:45:00,Gross Domestic Product (QoQ),HIGH,NZD
+4222c61d-b18c-421a-b043-dd243e0ce6c1,2025-03-20 05:45:00,Gross Domestic Product (YoY),HIGH,NZD
+d3602efa-0dc6-4725-8054-6d804a8482ce,2025-03-20 08:30:00,Employment Change s.a.,HIGH,AUD
+4e04623b-ff45-4632-a0f8-dd2266cd8e40,2025-03-20 08:30:00,Unemployment Rate s.a.,HIGH,AUD
+63c419f2-6265-4bdb-875a-976703dae2cb,2025-03-20 15:00:00,Claimant Count Change,HIGH,GBP
+36979003-e205-477a-b59c-cd828bffe889,2025-03-20 15:00:00,Employment Change (3M),HIGH,GBP
+9bea15e2-fd30-449a-b0a0-ba8cb7dd45e0,2025-03-20 15:00:00,ILO Unemployment Rate (3M),HIGH,GBP
+41e4ad8a-2386-4842-a66c-cb6f91bb2b16,2025-03-20 16:00:00,ECB's President Lagarde speech,HIGH,EUR
+55ec3a84-0197-444f-b34d-6d8a3e38b21f,2025-03-20 16:30:00,SNB Interest Rate Decision,HIGH,CHF
+6e704772-8d13-40e5-a647-24db8b5b3588,2025-03-20 16:30:00,SNB Monetary Policy Assessment,HIGH,CHF
+f0b9f9df-c1d0-4f4d-a4b7-66aced03ec25,2025-03-20 17:00:00,SNB Press Conference,HIGH,CHF
+4c96052e-49e6-44c5-be4c-3e44056624a3,2025-03-20 20:00:00,BoE Interest Rate Decision,HIGH,GBP
+98a7fb61-0bce-4118-8743-4d9da4152f18,2025-03-20 20:00:00,BoE Minutes,HIGH,GBP
+04afcc3c-c0d7-42f7-ae66-0787f1cacb8d,2025-03-20 20:00:00,BoE Monetary Policy Summary,HIGH,GBP
+eb4381f2-f306-484e-88f6-bcc3809df30e,2025-03-20 20:00:00,BoE MPC Vote Rate Cut,HIGH,GBP
+1d2deda1-d6c2-4f5b-a70a-cebf605d104d,2025-03-20 20:00:00,BoE MPC Vote Rate Hike,HIGH,GBP
+752fa320-905f-481b-9a8c-261469997793,2025-03-20 20:00:00,BoE MPC Vote Rate Unchanged,HIGH,GBP
+e84e3dbb-d6d4-4cd4-8ed0-059804e4bfaf,2025-03-20 22:40:00,President Trump speech,HIGH,USD
+6031b751-ad77-47f1-9aea-dcf35e524e08,2025-03-21 01:00:00,BoC's Governor Macklem speech,HIGH,CAD
+e2a227d1-d6bb-4be5-8f91-f89321fe076b,2025-03-21 23:00:00,President Trump speech,HIGH,USD
+38d18335-4dc4-4093-bfb8-f1cdbf24dec4,2025-03-24 16:30:00,HCOB Composite PMI,HIGH,EUR
+907ab062-abdd-4b8d-b5c2-5e0ac094bda8,2025-03-24 16:30:00,HCOB Manufacturing PMI,HIGH,EUR
+53c6b596-c947-4d16-8fef-8a4ac72b789c,2025-03-24 16:30:00,HCOB Services PMI,HIGH,EUR
+bd0c7036-1fca-4dd1-b0ee-ddccfdab5a3b,2025-03-24 17:00:00,HCOB Composite PMI,HIGH,EUR
+af7e61f4-8b4a-448b-9e26-62d89176cffa,2025-03-24 17:00:00,HCOB Manufacturing PMI,HIGH,EUR
+00952337-cbfb-4c3f-947a-83869afcbc6a,2025-03-24 17:00:00,HCOB Services PMI,HIGH,EUR
+f71ca130-254e-42fe-b3d7-292e7589a9ed,2025-03-24 17:30:00,S&P Global Composite PMI,HIGH,GBP
+90810c89-a9cb-48c4-8d6a-feef0e0739b9,2025-03-24 17:30:00,S&P Global Manufacturing PMI,HIGH,GBP
+454bc957-e095-420c-b5c4-8ddabfe4c040,2025-03-24 17:30:00,S&P Global Services PMI,HIGH,GBP
+6207f2a4-e231-40ed-8c89-6596ea0ec9c7,2025-03-24 21:45:00,S&P Global Manufacturing PMI,HIGH,USD
+65207f9f-72e7-4c90-aff3-857fb9ed58f2,2025-03-24 21:45:00,S&P Global Services PMI,HIGH,USD
+1d1a66af-6caf-47e4-ae17-e05220475fb0,2025-03-25 02:00:00,BoE's Governor Bailey speech,HIGH,GBP
+c43076ce-1425-4514-9316-f5933fb4e537,2025-03-25 11:20:00,BoJ Governor Ueda speech,HIGH,JPY
+3515a70d-5690-451a-8052-9575bde31bb8,2025-03-26 08:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+033e5b05-70b7-441d-b8d3-641ad595989f,2025-03-26 15:00:00,Consumer Price Index (MoM),HIGH,GBP
+3b8bff1c-5a3a-4122-8941-c897a6e26bc2,2025-03-26 15:00:00,Consumer Price Index (YoY),HIGH,GBP
+22a89b50-489c-4041-bfaf-f3cfab408ad8,2025-03-26 15:00:00,Core Consumer Price Index (YoY),HIGH,GBP
+aa5c8c72-6143-461f-a110-313127d86b2c,2025-03-27 20:30:00,Gross Domestic Product Annualized,HIGH,USD
+dac0f6ac-cd0a-4a98-93e6-2d9c18225567,2025-03-28 02:05:00,ECB's President Lagarde speech,HIGH,EUR
+0ebbcd81-2cd4-4820-b2d6-4f614ec65877,2025-03-28 07:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+0ef1e931-3c35-4e36-959f-f92a642f55f8,2025-03-28 07:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+fd0ff1d9-f4d5-490b-80fb-082b2ddd4f90,2025-03-28 15:00:00,Gross Domestic Product (QoQ),HIGH,GBP
+6eda2eac-247b-4240-a40a-03aa0e990922,2025-03-28 15:00:00,Gross Domestic Product (YoY),HIGH,GBP
+996080ea-dbab-42ff-b7f1-3f594aff6aaa,2025-03-28 15:00:00,Retail Sales (MoM),HIGH,GBP
+846e2bcf-9fbc-49d4-987f-4a553ced77a5,2025-03-28 20:30:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD
+f6ef9208-986e-4110-831d-b34525c4925b,2025-03-28 20:30:00,Core Personal Consumption Expenditures - Price Index (YoY),HIGH,USD
+5143cc43-4206-47b8-ae17-ce6bc97722c2,2025-03-31 09:30:00,NBS Manufacturing PMI,HIGH,CNY
+7693b10e-0768-4666-b87a-6f23b8383abf,2025-03-31 09:30:00,NBS Non-Manufacturing PMI,HIGH,CNY
+c0202d1c-748d-4188-8381-72189133a7b0,2025-03-31 14:00:00,Retail Sales (YoY),HIGH,EUR
+22c39ec2-51c8-478a-a0f6-b98c80b4aa0e,2025-03-31 20:00:00,Consumer Price Index (MoM),HIGH,EUR
+2c577ad9-420f-406a-abdc-ac03523ba04a,2025-03-31 20:00:00,Consumer Price Index (YoY),HIGH,EUR
+5bef834e-d05b-4fbb-addb-74537292379c,2025-03-31 20:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+0ff6b7fd-815e-49e7-aa2c-9b16cc35494c,2025-04-01 07:50:00,Tankan Large Manufacturing Index,HIGH,JPY
+65ba65c5-4eeb-4175-ab17-5048c5cec134,2025-04-01 08:30:00,Retail Sales s.a. (MoM),HIGH,AUD
+3a321b82-df0f-42d2-ba76-bebd165433fc,2025-04-01 09:45:00,RatingDog Manufacturing PMI,HIGH,CNY
+9b2412af-7a44-41c4-b5a1-23cabf6af838,2025-04-01 11:30:00,RBA Interest Rate Decision,HIGH,AUD
+2ae6bcbc-fbd2-4e49-82a1-a1debf4b3dd8,2025-04-01 11:30:00,RBA Monetary Policy Statement,HIGH,AUD
+a170cbef-f3f9-4591-a7ce-02b793b17860,2025-04-01 11:30:00,RBA Rate Statement,HIGH,AUD
+3aff19c9-9588-4cd9-9288-9f1e15b0963c,2025-04-01 12:30:00,RBA Press Conference,HIGH,AUD
+914bfe20-1bcd-4ebb-8906-6598f0e36517,2025-04-01 17:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+1ca0cf89-fed3-48d5-8519-04d1e6b76761,2025-04-01 17:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+27e0fccf-aa3c-47e0-a27b-5e0dc99b2f96,2025-04-01 17:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+e610034e-b85c-4382-b949-c81d2219ce9d,2025-04-01 17:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+f3fdb738-282d-492d-af06-516e1a402072,2025-04-01 20:30:00,ECB's President Lagarde speech,HIGH,EUR
+44260c1b-4c3a-47db-8e15-a50152462bec,2025-04-01 22:00:00,ISM Manufacturing PMI,HIGH,USD
+13f82f3e-f015-4c8a-9f8a-ffe0535f0103,2025-04-02 06:20:00,Fed's Goolsbee speech,HIGH,USD
+d49f33cf-2681-45cd-a84a-eaec36990224,2025-04-02 20:15:00,ADP Employment Change,HIGH,USD
+6f190f69-c28e-4e5b-a06a-0f0f973e74f0,2025-04-03 04:00:00,US Liberation Day Tariff Announcements,HIGH,USD
+2da08d1e-6fe4-4dad-bbb0-59eff25fa171,2025-04-03 08:30:00,Trade Balance (MoM),HIGH,AUD
+1d6efab5-f445-4dfa-b068-8d21cce85253,2025-04-03 09:45:00,RatingDog Services PMI,HIGH,CNY
+7d4cf69e-193a-458c-b546-14d1410333ed,2025-04-03 14:30:00,Consumer Price Index (YoY),HIGH,CHF
+583617c1-e251-44b6-a5d7-28abdfb3f9ed,2025-04-03 22:00:00,ISM Services PMI,HIGH,USD
+a790e5c2-2c07-4d5b-963d-0ce7b5a8c663,2025-04-04 20:30:00,Net Change in Employment,HIGH,CAD
+32e2da4d-eeba-4912-bfde-f5c77694a104,2025-04-04 20:30:00,Unemployment Rate,HIGH,CAD
+33d40b59-9348-4b23-8073-e6d02cb460f1,2025-04-04 20:30:00,Average Hourly Earnings (MoM),HIGH,USD
+2fbd6d01-1429-4f67-a7ee-f7ddcc43a762,2025-04-04 20:30:00,Average Hourly Earnings (YoY),HIGH,USD
+1c3d34b9-0f03-47ed-8d69-a690ad5e724d,2025-04-04 20:30:00,Nonfarm Payrolls,HIGH,USD
+6ce75085-9e5a-4d95-b47d-6787bf966b58,2025-04-04 23:25:00,Fed's Chair Powell speech,HIGH,USD
+36782f36-a8fc-4cea-992f-5f2cb6c9ded2,2025-04-07 17:00:00,Retail Sales (YoY),HIGH,EUR
+288ffe4d-cf95-45c3-bd66-535f56213e88,2025-04-09 10:00:00,RBNZ Interest Rate Decision,HIGH,NZD
+18155897-532e-4424-9423-b42f524397ac,2025-04-09 10:00:00,RBNZ Monetary Policy Review,HIGH,NZD
+a3228e28-8e74-44df-8f65-cc29e691feaf,2025-04-09 14:15:00,BoJ Governor Ueda speech,HIGH,JPY
+2fcca8b1-8b6b-4131-8cec-81541d19da93,2025-04-10 02:00:00,FOMC Minutes,HIGH,USD
+e1e0e7fe-5c7c-4d88-a4f8-252e262b3235,2025-04-10 09:30:00,Consumer Price Index (YoY),HIGH,CNY
+34f94b07-6722-4476-a936-39ea60cefc43,2025-04-10 18:00:00,RBA Governor Bullock speech,HIGH,AUD
+27dc242f-f0e5-406c-816b-8ac902a7c9e6,2025-04-10 20:30:00,Consumer Price Index (MoM),HIGH,USD
+de1544ba-a828-4e84-bdb8-e5430f083dfa,2025-04-10 20:30:00,Consumer Price Index (YoY),HIGH,USD
+06d66d33-72a3-4860-a5ec-7d7787e56355,2025-04-10 20:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD
+b663e7c1-4264-46a8-97aa-bec49e52a1bf,2025-04-10 20:30:00,Consumer Price Index ex Food & Energy (YoY),HIGH,USD
+83618a45-776c-482f-a46c-3896b25f6da4,2025-04-11 14:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+92153389-ae5c-4995-a58b-6200eabae5a9,2025-04-11 17:45:00,ECB's President Lagarde speech,HIGH,EUR
+76392152-e156-4f91-b579-d7ce615dac5d,2025-04-11 20:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
+ed5bdd60-f8b1-456f-9dfc-08352914417e,2025-04-11 22:00:00,Michigan Consumer Sentiment Index,HIGH,USD
+a8ca651b-7a24-45d7-afba-1f5217550f00,2025-04-15 09:30:00,RBA Meeting Minutes,HIGH,AUD
+9c73744d-234e-4b9e-93bc-2b8b5e5add2c,2025-04-15 14:00:00,Claimant Count Change,HIGH,GBP
+011577ba-490a-4a76-bb17-748e88969c2b,2025-04-15 14:00:00,Employment Change (3M),HIGH,GBP
+34b39ad2-10a2-4152-bc51-708514332208,2025-04-15 14:00:00,ILO Unemployment Rate (3M),HIGH,GBP
+db7d6770-c3e1-46d1-a62c-b8f2fd973a3c,2025-04-15 16:00:00,ECB Bank Lending Survey,HIGH,EUR
+4d69efeb-9509-4590-8cc2-7f42fa460930,2025-04-15 20:30:00,BoC Consumer Price Index Core (YoY),HIGH,CAD
+cc67e421-28ee-4544-bd3c-610ea6ea01a8,2025-04-15 20:30:00,Consumer Price Index (YoY),HIGH,CAD
+e81e9074-eb02-4c5f-af54-00e3ba80096c,2025-04-16 00:00:00,ECB's President Lagarde speech,HIGH,EUR
+e42f4387-4e22-4db6-9636-76cff918296e,2025-04-16 10:00:00,Gross Domestic Product (QoQ),HIGH,CNY
+6a8207d0-51d7-41c3-a083-a755a375e7a8,2025-04-16 10:00:00,Gross Domestic Product (YoY),HIGH,CNY
+7c6ef9e3-5072-439a-967e-dcd2446f6ea2,2025-04-16 10:00:00,Industrial Production (YoY),HIGH,CNY
+1c8fa96c-e2c6-4e36-945e-6a884743ae32,2025-04-16 10:00:00,Retail Sales (YoY),HIGH,CNY
+d45e66f6-55eb-40f8-8527-fe32b27c3a86,2025-04-16 14:00:00,Consumer Price Index (MoM),HIGH,GBP
+c6c3b99e-f135-4e2c-93af-f531f0e5e1d1,2025-04-16 14:00:00,Consumer Price Index (YoY),HIGH,GBP
+eabdb772-e3a6-45cc-8779-d095bb658ea5,2025-04-16 14:00:00,Core Consumer Price Index (YoY),HIGH,GBP
+871dcf65-25c1-4935-89d3-cd4bda7385cb,2025-04-16 20:30:00,Retail Sales (MoM),HIGH,USD
+7ab9cbc7-3a7a-4105-af70-68bf12491090,2025-04-16 20:30:00,Retail Sales Control Group,HIGH,USD
+d44beaff-124f-4745-8daf-144068a5b9c5,2025-04-16 21:45:00,BoC Interest Rate Decision,HIGH,CAD
+7ff1697e-2e39-4de9-bc9f-8a9a8b7e1ca3,2025-04-16 21:45:00,BoC Monetary Policy Report,HIGH,CAD
+1a5a7605-4461-4b4c-a697-bba5880da433,2025-04-16 21:45:00,BoC Monetary Policy Statement,HIGH,CAD
+4a31ea02-65fd-4ab7-b9c8-26bedd3c0880,2025-04-16 22:30:00,BoC Press Conference,HIGH,CAD
+aab5e281-ef02-46e6-b66d-0702b83e6626,2025-04-17 01:30:00,Fed's Chair Powell speech,HIGH,USD
+8b94f16e-7168-4da5-a96b-a37adbfd9942,2025-04-17 06:45:00,Consumer Price Index (QoQ),HIGH,NZD
+498ba832-0552-4138-bdd0-7a5e227cced6,2025-04-17 06:45:00,Consumer Price Index (YoY),HIGH,NZD
+f4354576-b877-4fdd-9e00-8635e537a0fa,2025-04-17 09:30:00,Employment Change s.a.,HIGH,AUD
+18b86ebf-b112-4719-8574-0606d415e21f,2025-04-17 09:30:00,Unemployment Rate s.a.,HIGH,AUD
+d5a2aaff-c3bf-4c9e-9e0b-2580636e325d,2025-04-17 20:15:00,ECB Main Refinancing Operations Rate,HIGH,EUR
+e6c6b81e-c61b-45ad-8c2a-b488e85910ff,2025-04-17 20:15:00,ECB Monetary Policy Statement,HIGH,EUR
+371dcd80-dd7a-4f29-87e4-c5be1f72c9a1,2025-04-17 20:15:00,ECB Rate On Deposit Facility,HIGH,EUR
+71aa891f-ee14-445a-9d0e-d314de8fc3a3,2025-04-17 20:45:00,ECB Press Conference,HIGH,EUR
+011f2bfd-c2b3-4ffc-8e4a-a90d04f68999,2025-04-22 22:00:00,ECB's President Lagarde speech,HIGH,EUR
+4ed3e3ef-3a5a-4723-9a8f-beb3e5974c8f,2025-04-23 15:30:00,HCOB Composite PMI,HIGH,EUR
+89e99099-8dda-4d9e-ad3e-0a5e1f2f6ebe,2025-04-23 15:30:00,HCOB Manufacturing PMI,HIGH,EUR
+2e69ded3-9625-493e-a0b4-bdba84274386,2025-04-23 15:30:00,HCOB Services PMI,HIGH,EUR
+47a52699-2228-4c36-9936-fdc217024b17,2025-04-23 16:00:00,HCOB Composite PMI,HIGH,EUR
+c74b5803-29cf-44c0-8a94-b7e8e3069bd7,2025-04-23 16:00:00,HCOB Manufacturing PMI,HIGH,EUR
+a9f81d87-0df9-44b5-8a23-3320b8a11671,2025-04-23 16:00:00,HCOB Services PMI,HIGH,EUR
+470f7df6-f779-417e-ab15-ad0fe6b745d4,2025-04-23 16:30:00,S&P Global Composite PMI,HIGH,GBP
+c7011805-27a6-487d-aa97-65aff6c98a87,2025-04-23 16:30:00,S&P Global Manufacturing PMI,HIGH,GBP
+223d31e1-28ac-4c3c-a92f-2a7aa5d4b827,2025-04-23 16:30:00,S&P Global Services PMI,HIGH,GBP
+52409f2b-7e55-4c32-8289-430c2f7bc14d,2025-04-23 21:45:00,S&P Global Manufacturing PMI,HIGH,USD
+03baa42e-ffc5-4aa4-a886-c7fe58285325,2025-04-23 21:45:00,S&P Global Services PMI,HIGH,USD
+e4e4ab6e-70fd-47c7-b9fd-c2bbd2f9849e,2025-04-24 01:15:00,BoE's Governor Bailey speech,HIGH,GBP
+87486703-106a-4d2d-966c-7e9ff07fd32f,2025-04-25 07:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+f3f48463-0ba3-4b05-853c-fe523f0ec42d,2025-04-25 07:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+d8a27c53-c5d0-4b65-ac0d-13672d58b02c,2025-04-25 14:00:00,Retail Sales (MoM),HIGH,GBP
+69c3cf4a-4efe-40b1-9f36-52702c1ace47,2025-04-30 09:30:00,Consumer Price Index (QoQ),HIGH,AUD
+69535986-264d-4666-a12a-5ad0744660f5,2025-04-30 09:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+94ae7329-74c7-4968-81c6-bfabf7901762,2025-04-30 09:30:00,RBA Trimmed Mean CPI (QoQ),HIGH,AUD
+8a49d7f9-4641-4707-82f6-f16a3c0f414e,2025-04-30 09:30:00,RBA Trimmed Mean CPI (YoY),HIGH,AUD
+ceebcaa0-e4dd-4c1e-a255-4c6c42e8cb38,2025-04-30 09:30:00,NBS Manufacturing PMI,HIGH,CNY
+bf68455b-b43e-4e88-ab64-ba5dd7c3d148,2025-04-30 09:30:00,NBS Non-Manufacturing PMI,HIGH,CNY
+53411d0d-a29e-4232-a74c-2ad8dacb236f,2025-04-30 09:45:00,RatingDog Manufacturing PMI,HIGH,CNY
+ec27293b-baaf-4596-8579-e9d814635d23,2025-04-30 14:00:00,Retail Sales (YoY),HIGH,EUR
+2f84c3ae-696b-4339-ac60-c45d9ba24d75,2025-04-30 16:00:00,Gross Domestic Product (QoQ),HIGH,EUR
+916a1339-77f9-47bf-a1f0-04ad208c8bfb,2025-04-30 16:00:00,Gross Domestic Product (YoY),HIGH,EUR
+f1ca722d-0731-432f-899d-2c20a0f4dd9d,2025-04-30 17:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR
+e29a35ff-ba63-4dd0-ba32-fb5372c46f0e,2025-04-30 17:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR
+a25bd557-bc28-4380-8e09-f3ff5d5202af,2025-04-30 20:00:00,Consumer Price Index (MoM),HIGH,EUR
+36f956f3-4ef3-4f76-b89a-c780d0e71e50,2025-04-30 20:00:00,Consumer Price Index (YoY),HIGH,EUR
+a10e70fa-37f6-4a19-8a28-d3b32d396971,2025-04-30 20:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+c3d24c5c-b73d-40a6-bdba-2ac215dcc6d1,2025-04-30 20:15:00,ADP Employment Change,HIGH,USD
+87ee4d44-7044-4d7e-b7f5-548a4ff4f305,2025-04-30 20:30:00,Gross Domestic Product Annualized,HIGH,USD
+037a44ce-80dc-45f8-a5b5-90fb94786dda,2025-04-30 22:00:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD
+dcfd4812-cd67-40f4-acaf-ae9b22d446f7,2025-04-30 22:00:00,Core Personal Consumption Expenditures - Price Index (YoY),HIGH,USD
+3fe70923-fb00-4d37-b5b3-eb9004a60a42,2025-04-30 23:00:00,President Trump speech,HIGH,USD
+c80e0017-05ad-44ac-9ff5-6e5e8c0f57be,2025-05-01 04:00:00,President Trump speech,HIGH,USD
+9861bee4-c023-41e0-955c-da9f7803f6e9,2025-05-01 08:00:00,President Trump speech,HIGH,USD
+d5a0a069-6241-4f0a-8ece-ce148eee93ba,2025-05-01 09:30:00,Trade Balance (MoM),HIGH,AUD
+0c9f6422-8083-4bbf-9ba0-444325f98d0a,2025-05-01 11:02:00,BoJ Monetary Policy Statement,HIGH,JPY
+56c19966-1dfd-483d-91f3-fc2b32e87483,2025-05-01 11:02:21,BoJ Interest Rate Decision,HIGH,JPY
+7c8f3f1d-4e57-4d33-b262-56f64aa7dffa,2025-05-01 14:30:00,BoJ Press Conference,HIGH,JPY
+09344611-98c3-4a4a-ad35-936b8fd0d298,2025-05-01 22:00:00,ISM Manufacturing PMI,HIGH,USD
+397f0657-906a-4880-a7b9-fbad019cc978,2025-05-02 09:30:00,Retail Sales s.a. (MoM),HIGH,AUD
+b9f8eb32-2cfb-49cb-b7f5-7bc427a86b53,2025-05-02 17:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+dcaf32b6-1d41-4a0e-a88a-9e829994df27,2025-05-02 17:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+ec82953a-d56c-4d85-800e-8625389c0a26,2025-05-02 17:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+a4b74ea4-022c-4a54-af58-d5a803e6537d,2025-05-02 17:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+337c3baa-3778-4716-98e7-5f48d5efe5d5,2025-05-02 20:30:00,Average Hourly Earnings (MoM),HIGH,USD
+7758fa4c-649f-4802-94c9-b9139ee5212f,2025-05-02 20:30:00,Average Hourly Earnings (YoY),HIGH,USD
+f2b921de-3da4-4680-b53b-01b6e92d6ca8,2025-05-02 20:30:00,Nonfarm Payrolls,HIGH,USD
+fedbeb41-66fd-4f81-9b04-c3864e18334d,2025-05-05 14:30:00,Consumer Price Index (YoY),HIGH,CHF
+9f157f6c-b30c-4ad0-bb3a-55df64950528,2025-05-05 22:00:00,ISM Services PMI,HIGH,USD
+cf34b879-58f2-4ea2-8451-edc9ea921734,2025-05-06 09:45:00,RatingDog Services PMI,HIGH,CNY
+ab4ace0d-dd49-4488-8a12-a073273a3af4,2025-05-06 15:35:00,SNB Chairman Schlegel speech,HIGH,CHF
+9948cb41-c8a0-4b15-b408-6ea4a66f2ead,2025-05-07 06:45:00,Employment Change,HIGH,NZD
+16e6647d-bdd2-4af7-8a70-10981111507c,2025-05-07 06:45:00,Unemployment Rate,HIGH,NZD
+5742e440-9d5d-4109-ab71-12204392f4c8,2025-05-07 17:00:00,Retail Sales (YoY),HIGH,EUR
+122d3205-cf67-426b-9bd6-eeadc622b932,2025-05-08 02:00:00,Fed Interest Rate Decision,HIGH,USD
+1ca62fc3-cbc5-4b12-a52e-ce0a2cb41723,2025-05-08 02:00:00,Fed Monetary Policy Statement,HIGH,USD
+bf8aef80-985e-418d-a9d5-4f38499ecd00,2025-05-08 02:30:00,FOMC Press Conference,HIGH,USD
+649b8eba-7d1a-4fcb-a785-f39a1d11f3c9,2025-05-08 19:02:00,BoE Interest Rate Decision,HIGH,GBP
+463e46b7-a84c-4f3f-b47f-4fe6d00c70e8,2025-05-08 19:02:00,BoE Minutes,HIGH,GBP
+47c6d1cb-f22c-4d41-b3fe-cb26ecbba3c1,2025-05-08 19:02:00,BoE Monetary Policy Report,HIGH,GBP
+3a86ab8f-6e85-49ce-9e97-921650542343,2025-05-08 19:02:00,BoE Monetary Policy Summary,HIGH,GBP
+0cff5d89-1450-4f83-b3ab-a588d123266b,2025-05-08 19:02:00,BoE MPC Vote Rate Cut,HIGH,GBP
+3750a51b-a049-4808-b8ba-3305b474896f,2025-05-08 19:02:00,BoE MPC Vote Rate Hike,HIGH,GBP
+9dcc5565-da93-49cd-990c-47c7cb47d9ef,2025-05-08 19:02:00,BoE MPC Vote Rate Unchanged,HIGH,GBP
+d2df2f76-dda7-448a-9c7a-6ec579fbb6ec,2025-05-08 19:30:00,BoE's Governor Bailey speech,HIGH,GBP
+5b2e1e73-1fe8-492d-bca6-252707aadb11,2025-05-08 22:00:00,BoC's Governor Macklem speech,HIGH,CAD
+8e98b274-703f-44b8-9013-af0ddea103c2,2025-05-08 22:00:00,President Trump speech,HIGH,USD
+bab7e471-22b5-4746-9036-29a9dfc80fe9,2025-05-09 16:40:00,BoE's Governor Bailey speech,HIGH,GBP
+1f89cbcb-b7b0-4f08-b6bf-ed1e4ea72b1a,2025-05-09 20:30:00,Net Change in Employment,HIGH,CAD
+fd6f31ea-ac02-45f1-8248-dac7af3e8e4e,2025-05-09 20:30:00,Unemployment Rate,HIGH,CAD
+aac6a8b5-165e-4d21-a5be-3b503f6336c8,2025-05-10 09:30:00,Consumer Price Index (YoY),HIGH,CNY
+3f1a41ec-4b9e-47b5-8454-c837fe6607e2,2025-05-13 14:00:00,Claimant Count Change,HIGH,GBP
+e678622f-9fe5-46de-be84-cf87e8a89433,2025-05-13 14:00:00,Employment Change (3M),HIGH,GBP
+86403c23-a0ba-4b0c-bcb4-b23f3f65323d,2025-05-13 14:00:00,ILO Unemployment Rate (3M),HIGH,GBP
+10bbe41b-63c5-4849-8c69-1efd65ac7f9d,2025-05-13 20:30:00,Consumer Price Index (MoM),HIGH,USD
+fa06e983-edb9-49a4-a9ac-2f63dfca0b3b,2025-05-13 20:30:00,Consumer Price Index (YoY),HIGH,USD
+1af11194-e852-483f-87e6-1ae3b42d0999,2025-05-13 20:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD
+369c5e01-8505-4192-8a34-3c9bdd441e7f,2025-05-13 20:30:00,Consumer Price Index ex Food & Energy (YoY),HIGH,USD
+ddcfbeba-5496-4c39-86f1-d6f59815ba95,2025-05-13 23:00:00,BoE's Governor Bailey speech,HIGH,GBP
+d424904d-430b-4247-954a-ea7cbb863120,2025-05-14 14:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+101094ea-b379-4ddd-a2a0-81007385c11c,2025-05-15 09:30:00,Employment Change s.a.,HIGH,AUD
+b7d19eda-72b8-4db8-9cec-d9a7f818a726,2025-05-15 09:30:00,Unemployment Rate s.a.,HIGH,AUD
+f968e202-7cbd-4a3b-8c43-82835282d2e0,2025-05-15 14:00:00,Gross Domestic Product (QoQ),HIGH,GBP
+f5976b49-c38e-45ee-be8e-96af05cd5837,2025-05-15 14:00:00,Gross Domestic Product (YoY),HIGH,GBP
+75e72ed1-e9ce-4f90-9bfe-611a3218886c,2025-05-15 17:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR
+db7d35cc-4ec9-4be9-8217-077b84ccc48b,2025-05-15 17:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR
+d94bd76d-5879-4921-abb1-3ac3abeb2d2b,2025-05-15 20:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
+f50ff4f6-4935-4ec0-b467-9a4ae4bfbfd0,2025-05-15 20:30:00,Retail Sales (MoM),HIGH,USD
+1384029d-7824-4c40-b899-00c5009ac6cb,2025-05-15 20:30:00,Retail Sales Control Group,HIGH,USD
+f7589430-ab61-4c76-a781-bb1f633e908a,2025-05-15 20:40:00,Fed's Chair Powell speech,HIGH,USD
+ed269ff8-4164-4f63-8afd-f1ad21ba584c,2025-05-16 07:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+740116bf-2ee3-41fb-ae4d-aacf05a54e59,2025-05-16 11:00:00,RBNZ Inflation Expectations (QoQ),HIGH,NZD
+f2fdf060-785d-422c-b927-dfa26f0141a4,2025-05-16 22:00:00,Michigan Consumer Sentiment Index,HIGH,USD
+942d8ee9-f906-4d97-a0ff-7b3c7f227485,2025-05-18 04:00:00,ECB's President Lagarde speech,HIGH,EUR
+f1725575-22b6-46cd-8dfc-ad6d6743e6c4,2025-05-19 10:00:00,Industrial Production (YoY),HIGH,CNY
+945c0b42-a4d1-4906-b263-cbc87e8400fb,2025-05-19 10:00:00,Retail Sales (YoY),HIGH,CNY
+bbc804d5-0d16-48b6-9f0e-32b444e166fe,2025-05-20 08:00:00,G7 Meeting,HIGH,EUR
+fbee2245-08cd-494b-a41d-7e789657610e,2025-05-20 12:30:00,RBA Interest Rate Decision,HIGH,AUD
+5f32e559-1330-42ad-84ce-d8d5afc9631e,2025-05-20 12:30:00,RBA Monetary Policy Statement,HIGH,AUD
+c0f9794c-8acf-45f4-a194-22aa937d5cc4,2025-05-20 12:30:00,RBA Rate Statement,HIGH,AUD
+ab43f631-0ea4-421e-8ebc-b3af3e44b28c,2025-05-20 13:30:00,RBA Press Conference,HIGH,AUD
+f4f60ba9-44ab-4642-b7b3-01b3e10a1557,2025-05-20 20:30:00,BoC Consumer Price Index Core (YoY),HIGH,CAD
+5de68629-52f7-4797-ad6c-b6fe9161f42d,2025-05-20 20:30:00,Consumer Price Index (YoY),HIGH,CAD
+85a8e6ac-69cd-4c4f-994b-b4e23c858ea6,2025-05-21 08:00:00,G7 Meeting,HIGH,EUR
+9d5452c2-52f5-44f4-b081-27f594cc6965,2025-05-21 14:00:00,Consumer Price Index (MoM),HIGH,GBP
+a34f6aae-5dea-4777-8821-066dca52384c,2025-05-21 14:00:00,Consumer Price Index (YoY),HIGH,GBP
+8fbe73c6-de97-4988-90b9-881a6ab975e2,2025-05-21 14:00:00,Core Consumer Price Index (YoY),HIGH,GBP
+508d35d7-4fee-4ec1-90b8-f7364f794008,2025-05-22 08:00:00,G7 Meeting,HIGH,EUR
+d84ef057-bb81-4c22-b095-a7826e9a9b32,2025-05-22 10:00:00,Budget Release,HIGH,NZD
+fdfc77ee-11e5-40dc-9666-98ab656bccdb,2025-05-22 15:30:00,HCOB Composite PMI,HIGH,EUR
+b9863086-f2a2-460e-a0ae-14927dcc85fe,2025-05-22 15:30:00,HCOB Manufacturing PMI,HIGH,EUR
+25513b9a-2009-43f0-baac-dad7f327efec,2025-05-22 15:30:00,HCOB Services PMI,HIGH,EUR
+436c9f6e-f7c0-47ec-aef6-f01d8d98c3e1,2025-05-22 16:00:00,HCOB Composite PMI,HIGH,EUR
+6e342e58-3ccc-4186-8efe-3acaa10ec8ab,2025-05-22 16:00:00,HCOB Manufacturing PMI,HIGH,EUR
+b0f15025-8e07-493d-bd35-388f472fb682,2025-05-22 16:00:00,HCOB Services PMI,HIGH,EUR
+2976298c-6ddd-4ed0-9170-a46c020470ca,2025-05-22 16:30:00,S&P Global Composite PMI,HIGH,GBP
+7c55daea-db21-4289-892e-c5e92a842e42,2025-05-22 16:30:00,S&P Global Manufacturing PMI,HIGH,GBP
+b9e7566b-3f4b-40a2-aa51-e871d4187267,2025-05-22 16:30:00,S&P Global Services PMI,HIGH,GBP
+755bd761-b252-4421-af78-8798dada8882,2025-05-22 21:45:00,S&P Global Manufacturing PMI,HIGH,USD
+acc0f86c-60e4-4b78-bf66-fdc5c9c2a12a,2025-05-22 21:45:00,S&P Global Services PMI,HIGH,USD
+bf6b196e-7131-4ef6-8091-b47cef2eeba2,2025-05-23 02:30:00,BoC's Governor Macklem speech,HIGH,CAD
+87911824-9e47-4b55-a151-9582d6fdbe00,2025-05-23 05:22:00,ECB's President Lagarde speech,HIGH,EUR
+feedf6a1-fece-4b30-b679-9b6d2492aaef,2025-05-23 06:45:00,Retail Sales (QoQ),HIGH,NZD
+03cc26aa-b939-4806-8555-b8b0d687f2cd,2025-05-23 14:00:00,Retail Sales (MoM),HIGH,GBP
+d9889632-f059-4e46-a1fc-9c996306330c,2025-05-26 02:40:00,Fed's Chair Powell speech,HIGH,USD
+1e0a2ba5-db4e-4380-92f0-046aac988099,2025-05-26 21:20:00,ECB's President Lagarde speech,HIGH,EUR
+9835dd7b-8c11-4b3d-98bb-90e2cade2b78,2025-05-27 08:00:00,BoJ Governor Ueda speech,HIGH,JPY
+03da6d34-fea0-421b-9889-5acb63721580,2025-05-28 00:20:00,SNB Chairman Schlegel speech,HIGH,CHF
+b387729c-8ccd-4bd2-9eee-375df8c19864,2025-05-28 09:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+8c0b86f6-09c3-433b-a873-b5e82f422961,2025-05-28 10:00:00,RBNZ Interest Rate Decision,HIGH,NZD
+cd39dc67-d92c-42ad-9010-20ddce893ee7,2025-05-28 10:00:00,RBNZ Monetary Policy Review,HIGH,NZD
+83425b01-0df9-48a7-be05-b117a59f2be0,2025-05-28 11:00:00,RBNZ Press Conference,HIGH,NZD
+c7b96a24-4272-4f96-bfaa-5e6727576301,2025-05-29 02:00:00,RBNZ's Governor Hawkesby speech,HIGH,NZD
+e3568b5b-a7f9-447c-a271-75d712ea405e,2025-05-29 02:00:00,FOMC Minutes,HIGH,USD
+c8c102f8-5a75-4bc8-ac49-d001899a9eb1,2025-05-29 20:30:00,Gross Domestic Product Annualized,HIGH,USD
+1b4bfb06-d3fd-4359-8f69-09ec8b44e3e7,2025-05-30 03:00:00,BoE's Governor Bailey speech,HIGH,GBP
+af1cb850-e454-474c-9319-dfc57b9c634e,2025-05-30 07:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+e8164724-8184-4c38-802d-f61235633cec,2025-05-30 07:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+cfc89a51-bb6d-47c9-8e40-f7ccf0741a26,2025-05-30 09:30:00,Retail Sales s.a. (MoM),HIGH,AUD
+92374562-70f7-42e4-8692-5b05e18bd388,2025-05-30 14:00:00,Retail Sales (YoY),HIGH,EUR
+64f78052-d73e-486c-abbe-1d04cd2766a9,2025-05-30 20:00:00,Consumer Price Index (MoM),HIGH,EUR
+7bdd4dca-6097-4d50-ba85-ce5adf85ca2b,2025-05-30 20:00:00,Consumer Price Index (YoY),HIGH,EUR
+6b7daefe-bce4-48b5-849f-32c903611cde,2025-05-30 20:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+50070470-284b-4d7d-ba15-bbd81f963334,2025-05-30 20:30:00,Gross Domestic Product Annualized,HIGH,CAD
+dc4e2316-e4e2-41ba-812c-4344f9c69c53,2025-05-30 20:30:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD
+86a936fa-5179-440c-8483-66a2765086cd,2025-05-30 20:30:00,Core Personal Consumption Expenditures - Price Index (YoY),HIGH,USD
+d71caeea-d5ca-4e1e-be87-15940efa4d92,2025-05-31 09:30:00,NBS Manufacturing PMI,HIGH,CNY
+9bd21997-636c-4648-a7ab-1673c52415da,2025-05-31 09:30:00,NBS Non-Manufacturing PMI,HIGH,CNY
+b8c2789f-5c80-47ce-9864-7d108657727c,2025-06-02 15:00:00,Gross Domestic Product (QoQ),HIGH,CHF
+321946df-e94b-4f01-9930-87a18432df1d,2025-06-02 22:00:00,ISM Manufacturing PMI,HIGH,USD
+6106889d-6d59-4ee3-aa3a-73103a3c680d,2025-06-03 01:00:00,Fed's Chair Powell speech,HIGH,USD
+c2ca74b3-631b-4703-a93a-b21daeec6dcb,2025-06-03 09:30:00,RBA Meeting Minutes,HIGH,AUD
+7aa961ac-cb4d-4e35-af38-4292e87be2a4,2025-06-03 09:45:00,RatingDog Manufacturing PMI,HIGH,CNY
+a95e8cc5-2231-479a-af10-8c6d91971a66,2025-06-03 14:30:00,Consumer Price Index (YoY),HIGH,CHF
+93c76631-b982-4c86-b879-1c74dc5889f0,2025-06-03 15:50:00,BoJ Governor Ueda speech,HIGH,JPY
+4c271597-fe03-46b0-b306-433a31443343,2025-06-03 17:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+c7c9aeb0-39d0-4177-9ba7-d7126fdfeeeb,2025-06-03 17:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+664e3872-3f8d-4fb4-92df-661c8a61a6fb,2025-06-03 17:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+591a261e-6557-4104-914e-17d14a380b35,2025-06-03 17:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+b709a9c4-347e-4d7f-85f6-1123321b8e38,2025-06-03 17:15:00,BoE Monetary Policy Report Hearings,HIGH,GBP
+2b7f05d4-ac84-4936-b1ab-61dd56c8c650,2025-06-04 09:30:00,Gross Domestic Product (QoQ),HIGH,AUD
+eeb1fd26-e46f-4663-ab16-ef2e638c9c60,2025-06-04 20:15:00,ADP Employment Change,HIGH,USD
+869115e5-85fc-4582-8f1a-bcd804a5217a,2025-06-04 21:45:00,BoC Interest Rate Decision,HIGH,CAD
+1a7fcffd-154a-4033-8180-c6fc388d0828,2025-06-04 21:45:00,BoC Monetary Policy Statement,HIGH,CAD
+c4617a64-3cb8-4b9b-8ac1-88deca24d830,2025-06-04 22:00:00,ISM Services PMI,HIGH,USD
+91a77aa6-c8e6-44bf-9afb-6bd0440220bb,2025-06-04 22:30:00,BoC Press Conference,HIGH,CAD
+749a153b-3d9c-4622-bbea-0b09fd9095a3,2025-06-05 09:30:00,Trade Balance (MoM),HIGH,AUD
+8d4483f2-7acd-45a5-94bd-4627b30b0c1d,2025-06-05 09:45:00,RatingDog Services PMI,HIGH,CNY
+5b359c63-7db8-4898-8983-3810b9c1f503,2025-06-05 20:15:00,ECB Main Refinancing Operations Rate,HIGH,EUR
+51fab329-d389-4b85-b218-8d2fbdd99ea9,2025-06-05 20:15:00,ECB Monetary Policy Statement,HIGH,EUR
+aad3dd5a-6f1e-4cc9-a8f4-bdfdead4ab58,2025-06-05 20:15:00,ECB Rate On Deposit Facility,HIGH,EUR
+6379ae21-29b2-4d6d-a2ec-9aa944c7af79,2025-06-05 20:45:00,ECB Press Conference,HIGH,EUR
+3fd47bf2-ef84-4047-b487-35fb3e7b29d7,2025-06-06 16:30:00,ECB's President Lagarde speech,HIGH,EUR
+c7a607d6-b23e-4225-be5c-2abf3ce774d4,2025-06-06 17:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR
+30c2147f-6928-47a8-8759-5cfdf5d9c867,2025-06-06 17:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR
+143c62d0-646f-4b5d-9475-30402d586def,2025-06-06 17:00:00,Retail Sales (YoY),HIGH,EUR
+36ced5ca-25cd-47a6-b474-e3416fdf08f6,2025-06-06 20:30:00,Net Change in Employment,HIGH,CAD
+f41b0829-a77a-4b4e-aa28-f989a4fd71cc,2025-06-06 20:30:00,Unemployment Rate,HIGH,CAD
+4c107ae6-c9ec-4fb2-8f0b-8aaf1dc7ca87,2025-06-06 20:30:00,Average Hourly Earnings (MoM),HIGH,USD
+f5effcee-6bc8-4ffb-9dc2-380fea8596c9,2025-06-06 20:30:00,Average Hourly Earnings (YoY),HIGH,USD
+5c5f092e-e40f-441f-8627-9e9caaf6581c,2025-06-06 20:30:00,Nonfarm Payrolls,HIGH,USD
+58eecafc-6352-46a9-b04f-96a88edaa889,2025-06-07 15:30:00,ECB's President Lagarde speech,HIGH,EUR
+aeeb6a1c-3362-4b66-8fe1-11b032eeaf8a,2025-06-09 07:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+b37706b3-6afe-4128-b3ce-e0899604740f,2025-06-09 09:30:00,Consumer Price Index (YoY),HIGH,CNY
+f418aecb-1992-4cc4-915c-648558de7a1c,2025-06-10 14:00:00,Claimant Count Change,HIGH,GBP
+72b23432-1f1a-4167-b861-845a43a0e16b,2025-06-10 14:00:00,Employment Change (3M),HIGH,GBP
+4c7aeca7-732e-45fd-943d-5c0faa225f67,2025-06-10 14:00:00,ILO Unemployment Rate (3M),HIGH,GBP
+1c8edf49-eac9-4b03-b9df-1159a8b5a031,2025-06-11 20:30:00,Consumer Price Index (MoM),HIGH,USD
+b82ecd0c-8259-46e6-9295-2421788a0844,2025-06-11 20:30:00,Consumer Price Index (YoY),HIGH,USD
+8a6493f2-77b9-4c59-a8ae-b098038f5616,2025-06-11 20:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD
+f6358f56-380e-4b74-956d-a395a324bf9a,2025-06-11 20:30:00,Consumer Price Index ex Food & Energy (YoY),HIGH,USD
+68f364d7-a36e-4c5c-aa54-824da074472d,2025-06-12 20:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
+570f0d1d-eb82-4955-ac3d-bed57256472c,2025-06-13 14:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+622ccdc1-3c38-4da5-a9fd-225387dbfb0d,2025-06-13 22:00:00,Michigan Consumer Sentiment Index,HIGH,USD
+52738f0e-ff22-4c03-bfd3-6faa1e82a893,2025-06-16 10:00:00,Industrial Production (YoY),HIGH,CNY
+2570753e-6ad1-4912-8280-dbc1b1c68e6c,2025-06-16 10:00:00,Retail Sales (YoY),HIGH,CNY
+91c34b9a-19b0-48ac-a308-7bc96c98d98b,2025-06-17 11:00:00,BoJ Monetary Policy Statement,HIGH,JPY
+476b8063-6b4a-4259-80a8-50f85bd9dad8,2025-06-17 11:31:14,BoJ Interest Rate Decision,HIGH,JPY
+3a484b94-4703-422d-bd31-f77622950e46,2025-06-17 14:30:00,BoJ Press Conference,HIGH,JPY
+607b3353-244c-4b39-b6da-9590947eb13f,2025-06-17 20:30:00,Retail Sales (MoM),HIGH,USD
+e0527bf4-bf4f-4bd8-a0c5-ebae9cb3ed8f,2025-06-17 20:30:00,Retail Sales Control Group,HIGH,USD
+3788cc3d-f94c-4ce8-9cb5-31e5309b011a,2025-06-18 14:00:00,Consumer Price Index (MoM),HIGH,GBP
+8a6b6c23-3f5b-4cd7-a39b-eed87434c44b,2025-06-18 14:00:00,Consumer Price Index (YoY),HIGH,GBP
+0896e196-870d-4907-97ff-0a654d8c8412,2025-06-18 14:00:00,Core Consumer Price Index (YoY),HIGH,GBP
+6abbdf4a-5f67-4e41-9f3a-caa93febcee5,2025-06-18 23:30:00,BoC's Governor Macklem speech,HIGH,CAD
+7bf0e98d-ff60-4e05-9d68-3c6c17f65e62,2025-06-19 02:00:00,Fed Interest Rate Decision,HIGH,USD
+7f5e355a-c11b-4cd7-b903-9cb651b637c0,2025-06-19 02:00:00,Fed Monetary Policy Statement,HIGH,USD
+410e5724-5f68-4b7a-ac33-facf30b89596,2025-06-19 02:00:00,FOMC Economic Projections,HIGH,USD
+36f23aaf-de77-4f5e-a296-ad2e2c42ee85,2025-06-19 02:00:00,Interest Rate Projections - 1st year,HIGH,USD
+15e974db-77e8-421c-9306-698da4e58f43,2025-06-19 02:00:00,Interest Rate Projections - 2nd year,HIGH,USD
+db1eb0ef-f836-4e2c-b3b5-baf72abfde00,2025-06-19 02:00:00,Interest Rate Projections - Current,HIGH,USD
+81edf129-099d-444f-acff-ca3e8ef980bc,2025-06-19 02:00:00,Interest Rate Projections - Longer,HIGH,USD
+82629cc1-ecc0-46e2-85c4-5996e2b1a0ef,2025-06-19 02:30:00,FOMC Press Conference,HIGH,USD
+5f14b20a-e0b8-4ae7-956f-9199652b4c16,2025-06-19 06:45:00,Gross Domestic Product (QoQ),HIGH,NZD
+03f0c608-72c5-4c93-8154-9ecb05422918,2025-06-19 06:45:00,Gross Domestic Product (YoY),HIGH,NZD
+74eb10e9-c7c1-4822-b873-0c8c6f232721,2025-06-19 09:30:00,Employment Change s.a.,HIGH,AUD
+b0735ba4-5170-4ba8-a536-6bd7ef188e48,2025-06-19 09:30:00,Unemployment Rate s.a.,HIGH,AUD
+7fa6f50e-adbe-4da5-9f51-6f0014292f9f,2025-06-19 15:30:00,SNB Interest Rate Decision,HIGH,CHF
+25cba058-44f0-47d8-b892-4757b87740ce,2025-06-19 15:30:00,SNB Monetary Policy Assessment,HIGH,CHF
+04d4322c-29ce-4ef0-b1ce-0c842ecfc022,2025-06-19 15:30:00,ECB's President Lagarde speech,HIGH,EUR
+8fa97e3d-ee3a-41d2-94ac-8311fc519a71,2025-06-19 16:00:00,SNB Press Conference,HIGH,CHF
+c81f6a82-57f6-49f3-ab99-9e118499ba40,2025-06-19 19:00:00,BoE Interest Rate Decision,HIGH,GBP
+e795714a-c2d7-48e8-9006-3c764c002f60,2025-06-19 19:00:00,BoE Minutes,HIGH,GBP
+faa74565-e048-4314-81bb-a259f5eee788,2025-06-19 19:00:00,BoE Monetary Policy Summary,HIGH,GBP
+e79d0e30-ecc5-43ac-8b16-2ba809afd7a4,2025-06-19 19:00:00,BoE MPC Vote Rate Cut,HIGH,GBP
+d060fabf-4e7f-4cea-b479-bb1d3cf20d5f,2025-06-19 19:00:00,BoE MPC Vote Rate Hike,HIGH,GBP
+0c48c4ca-92c5-49c3-8742-9be1bfa0e9d7,2025-06-19 19:00:00,BoE MPC Vote Rate Unchanged,HIGH,GBP
+aa20d5c3-078c-4dc0-aee9-c363fa383314,2025-06-20 14:00:00,Retail Sales (MoM),HIGH,GBP
+da78a668-032f-4da2-ae76-3ce9ba48b7d5,2025-06-23 15:30:00,HCOB Composite PMI,HIGH,EUR
+4b884bd9-610e-4f79-8bc9-6eb4b9d3574e,2025-06-23 15:30:00,HCOB Manufacturing PMI,HIGH,EUR
+d7e4fb73-d3e9-46c4-b791-caa6074ff49e,2025-06-23 15:30:00,HCOB Services PMI,HIGH,EUR
+516a039a-ed01-496f-ba14-241bdc40375b,2025-06-23 16:00:00,HCOB Composite PMI,HIGH,EUR
+e69cbf1f-1139-4f36-bfef-86fd2449393a,2025-06-23 16:00:00,HCOB Manufacturing PMI,HIGH,EUR
+a55a3358-4d5a-4172-920a-82c356d952e0,2025-06-23 16:00:00,HCOB Services PMI,HIGH,EUR
+b27fc316-f4de-4401-84a9-cf0d62b3ca95,2025-06-23 16:30:00,S&P Global Composite PMI,HIGH,GBP
+5b37f43b-d548-4042-ba2f-dcd7a7fa56a8,2025-06-23 16:30:00,S&P Global Manufacturing PMI,HIGH,GBP
+cb40ba3b-da27-4d8c-9855-8e7bb69508a7,2025-06-23 16:30:00,S&P Global Services PMI,HIGH,GBP
+001a7c56-22c7-4673-93d4-adc8c4cdf0da,2025-06-23 21:00:00,ECB's President Lagarde speech,HIGH,EUR
+98d5d77d-4113-419f-bcf4-c26f7fe6ac83,2025-06-23 21:45:00,S&P Global Manufacturing PMI,HIGH,USD
+74ec6ab2-ac08-4e7d-ad10-b80ded71e0b1,2025-06-23 21:45:00,S&P Global Services PMI,HIGH,USD
+465771fd-cda0-4319-a4f1-b9a0356b1438,2025-06-24 08:00:00,NATO Summit,HIGH,EUR
+27b2fcdf-ee3a-48ee-aa02-55b28cbcefa4,2025-06-24 20:30:00,BoC Consumer Price Index Core (YoY),HIGH,CAD
+32103730-199f-4713-8d9b-be0e4e53c1b0,2025-06-24 20:30:00,Consumer Price Index (YoY),HIGH,CAD
+9657ce72-bcfb-4f4c-818c-e358ce3ec000,2025-06-24 22:00:00,BoE's Governor Bailey speech,HIGH,GBP
+c0e8bb65-362f-4e24-9533-2a852a3d9cde,2025-06-24 22:00:00,Fed's Chair Powell testifies,HIGH,USD
+4bef7545-7975-4537-a428-1b894400a4a0,2025-06-25 08:00:00,NATO Summit,HIGH,EUR
+f2717a0d-027f-4c17-858c-4066abd50342,2025-06-25 09:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+22544154-5c58-4c34-9926-f69b8aa1cb55,2025-06-25 22:00:00,Fed's Chair Powell testifies,HIGH,USD
+2ae46b79-5ec0-430b-9ac3-147922a079de,2025-06-26 19:00:00,BoE's Governor Bailey speech,HIGH,GBP
+0282a858-4ec9-498f-a5db-5bc62b6d1a4a,2025-06-26 20:30:00,Gross Domestic Product Annualized,HIGH,USD
+bf8318ff-3370-45f6-9b0d-d80ddf868b7b,2025-06-27 07:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+83d16122-765e-42dd-a7e7-6e8f069d6750,2025-06-27 07:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+9764d47d-5bfb-4d78-af18-e886d55f2404,2025-06-27 20:30:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD
+d2eb1de2-579d-45dc-98c3-af20a0185713,2025-06-27 20:30:00,Core Personal Consumption Expenditures - Price Index (YoY),HIGH,USD
+4f13e19e-0164-4fe4-821c-9593b5762963,2025-06-28 04:30:00,Bank Stress Test Results,HIGH,USD
+5fd06a83-b151-4f09-8398-2bf884c680f2,2025-06-30 09:30:00,NBS Manufacturing PMI,HIGH,CNY
+511d771b-3690-45e2-8794-f7ca5e02f2a8,2025-06-30 09:30:00,NBS Non-Manufacturing PMI,HIGH,CNY
+df3dc5d4-008d-4d81-b91a-6b91eddd9a3a,2025-06-30 14:00:00,Retail Sales (YoY),HIGH,EUR
+b72c37a8-5dbb-4a51-ad05-07e37364eaff,2025-06-30 14:00:00,Gross Domestic Product (QoQ),HIGH,GBP
+f88e98f6-211c-469c-adf9-8d30bb5e1350,2025-06-30 14:00:00,Gross Domestic Product (YoY),HIGH,GBP
+4402431d-e293-4364-95c6-8588b8483d1a,2025-06-30 20:00:00,Consumer Price Index (MoM),HIGH,EUR
+d29a6abb-327f-4030-b1a9-393053fa2a2c,2025-06-30 20:00:00,Consumer Price Index (YoY),HIGH,EUR
+7ba2fc07-8890-40f1-ae02-c8a4eb2cdd22,2025-06-30 20:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+d70d2d5e-4948-4851-989a-309d9c3bfc24,2025-07-01 03:00:00,ECB's President Lagarde speech,HIGH,EUR
+5a0ac619-f68f-4d33-b1a1-533e22c7f71e,2025-07-01 07:50:00,Tankan Large Manufacturing Index,HIGH,JPY
+9f5aceaa-dffa-4ecb-b1dc-3fd03af45b73,2025-07-01 09:45:00,RatingDog Manufacturing PMI,HIGH,CNY
+e4f24781-d0f3-493c-b1a3-5f72c58ebd23,2025-07-01 17:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+96141a17-9549-4a22-aea9-3ebe876de82c,2025-07-01 17:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+93f9c035-f9c3-454d-b49f-b9ae6978e0ae,2025-07-01 17:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+ca630e73-197d-44bc-9118-855357f02d4f,2025-07-01 17:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+ccb44840-049a-4cbd-8da9-8aa317499f94,2025-07-01 21:30:00,ECB's President Lagarde speech,HIGH,EUR
+a82c048a-ae38-4803-941a-d2e74a6e0d66,2025-07-01 21:30:00,BoJ Governor Ueda speech,HIGH,JPY
+3ec36a96-d6a1-464f-b7c3-d49080ec5e90,2025-07-01 21:30:00,BoE's Governor Bailey speech,HIGH,GBP
+2febcffa-f9be-425d-8e0e-819d27811ebe,2025-07-01 21:30:00,Fed's Chair Powell speech,HIGH,USD
+a0869893-31fc-40c0-80ae-6a19e45accd9,2025-07-01 22:00:00,ISM Manufacturing PMI,HIGH,USD
+12da2dd3-ac50-4efc-9b51-03945eee0072,2025-07-02 09:30:00,Retail Sales s.a. (MoM),HIGH,AUD
+f836dfe2-7b29-4abd-96b4-6f7af47ac103,2025-07-02 20:15:00,ADP Employment Change,HIGH,USD
+35ce46f7-d32c-4338-9b6d-1f5dba7fbb2e,2025-07-02 22:15:00,ECB's President Lagarde speech,HIGH,EUR
+7eeb1dd7-5828-47f4-9835-f522a37b7800,2025-07-03 09:30:00,Trade Balance (MoM),HIGH,AUD
+faea353c-1f15-470a-b303-ccde0b871b37,2025-07-03 09:45:00,RatingDog Services PMI,HIGH,CNY
+b4182f94-c9f1-4bad-9faf-69943ec50642,2025-07-03 14:30:00,Consumer Price Index (YoY),HIGH,CHF
+b6e3934a-c6a1-45bf-accc-03fd34cdaa16,2025-07-03 20:30:00,Average Hourly Earnings (MoM),HIGH,USD
+8c830b6a-d583-4ca2-9ebe-4ab355fb54fc,2025-07-03 20:30:00,Average Hourly Earnings (YoY),HIGH,USD
+3cfdced8-d9b7-4a1d-b1d0-c38cf35e8ebc,2025-07-03 20:30:00,Nonfarm Payrolls,HIGH,USD
+9b4c8638-ce0f-4d3b-b3f6-2e1abb3e7425,2025-07-03 22:00:00,ISM Services PMI,HIGH,USD
+b3fdb9d2-3a93-4900-be33-1192a74a6a53,2025-07-04 13:30:00,ECB's President Lagarde speech,HIGH,EUR
+c3e6139a-71c1-4fd8-bb00-98bcf56dd0c4,2025-07-05 23:45:00,BoE's Governor Bailey speech,HIGH,GBP
+e8fd5330-f81d-4ebe-91a5-0acff429e4a0,2025-07-07 17:00:00,Retail Sales (YoY),HIGH,EUR
+979578b6-bf0b-4166-8467-86f68edffbf1,2025-07-08 12:30:00,RBA Interest Rate Decision,HIGH,AUD
+def5023a-1b90-419a-927a-2dc630b2a5b7,2025-07-08 12:30:00,RBA Monetary Policy Statement,HIGH,AUD
+5fb1aa79-d5bc-4001-b9e9-71d312fc2a24,2025-07-08 12:30:00,RBA Rate Statement,HIGH,AUD
+a5e897bb-ad28-4936-aa00-3c0afd0cdd75,2025-07-08 13:30:00,RBA Press Conference,HIGH,AUD
+d5160c51-bc7f-4f94-9690-055bed3be0b2,2025-07-09 09:30:00,Consumer Price Index (YoY),HIGH,CNY
+a0654697-8e3a-4053-91aa-74cd9b9c8aa7,2025-07-09 10:00:00,RBNZ Interest Rate Decision,HIGH,NZD
+fd70f02f-fcba-4b56-8dae-90ce844eca23,2025-07-09 10:00:00,RBNZ Monetary Policy Review,HIGH,NZD
+26782102-aafe-4eef-b1d1-83969b2ec639,2025-07-10 02:00:00,FOMC Minutes,HIGH,USD
+e667465a-09e8-445c-afb1-bbcae2033f54,2025-07-10 14:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+0e96cfd1-3987-47ff-9720-9d1034691d86,2025-07-11 20:30:00,Net Change in Employment,HIGH,CAD
+80c64242-dd83-489c-9028-8e3af09eb5f5,2025-07-11 20:30:00,Unemployment Rate,HIGH,CAD
+1adcbf9f-2a88-43f4-89f8-6864073c599f,2025-07-15 02:00:00,BoE's Governor Bailey speech,HIGH,GBP
+c71ee698-1cd6-490e-b78e-26a0b088ade7,2025-07-15 10:00:00,Gross Domestic Product (QoQ),HIGH,CNY
+be764f1c-dfc1-47c8-9371-eb4d41fa2b54,2025-07-15 10:00:00,Gross Domestic Product (YoY),HIGH,CNY
+f56fd8aa-b8f9-4d13-9ef8-4df7005be65b,2025-07-15 10:00:00,Industrial Production (YoY),HIGH,CNY
+2c5f7708-65da-4921-a81d-c4be52898a8d,2025-07-15 10:00:00,Retail Sales (YoY),HIGH,CNY
+dd11ba13-66ee-41da-9c81-33123b4c5186,2025-07-15 20:30:00,BoC Consumer Price Index Core (YoY),HIGH,CAD
+eb18c818-575e-44ac-93e8-61694f6a8109,2025-07-15 20:30:00,Consumer Price Index (YoY),HIGH,CAD
+d15033ac-c31b-41da-b481-a877d6512e44,2025-07-15 20:30:00,Consumer Price Index (MoM),HIGH,USD
+1df6a775-fc28-467e-a187-e25c9b839d82,2025-07-15 20:30:00,Consumer Price Index (YoY),HIGH,USD
+a9fdc9f8-cbf0-4c55-990f-ab78a29c8e47,2025-07-15 20:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD
+c7dd87df-0781-4796-804a-249b87ffb21f,2025-07-15 20:30:00,Consumer Price Index ex Food & Energy (YoY),HIGH,USD
+063bc58d-9421-4fb4-9b36-53b4eff5ba4b,2025-07-16 04:00:00,BoE's Governor Bailey speech,HIGH,GBP
+0e5b6448-0486-47b0-994b-ef80b250f176,2025-07-16 14:00:00,Consumer Price Index (MoM),HIGH,GBP
+c8bb2b5c-7ddd-461b-a2b0-e8da14ac9d0d,2025-07-16 14:00:00,Consumer Price Index (YoY),HIGH,GBP
+9a3bdcb8-12b8-46a2-95cd-41203d2d8023,2025-07-16 14:00:00,Core Consumer Price Index (YoY),HIGH,GBP
+11eeb542-3799-482a-846a-d6595b342b06,2025-07-16 20:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
+f2dde1ff-084d-4973-8cf2-96056035e399,2025-07-17 09:30:00,Employment Change s.a.,HIGH,AUD
+5ecf8890-26ad-4884-ba6d-075bfe9d3b8c,2025-07-17 09:30:00,Unemployment Rate s.a.,HIGH,AUD
+d56e722d-ca5b-454e-9b68-a1199778f956,2025-07-17 14:00:00,Claimant Count Change,HIGH,GBP
+b4c6636e-196e-4bf9-af8e-e3c31b68b9e1,2025-07-17 14:00:00,Employment Change (3M),HIGH,GBP
+1b421423-f8aa-4228-ad32-1c231fc7a31e,2025-07-17 14:00:00,ILO Unemployment Rate (3M),HIGH,GBP
+d5f05a5d-907c-4947-a57e-4bafcc1c5a22,2025-07-17 20:30:00,Retail Sales (MoM),HIGH,USD
+c7c3a72b-2523-4014-aac0-6b07dcdaa73d,2025-07-17 20:30:00,Retail Sales Control Group,HIGH,USD
+196658f0-1618-44ab-9d24-7479ddcca26a,2025-07-18 22:00:00,Michigan Consumer Sentiment Index,HIGH,USD
+53d9754d-20b5-421a-a96d-b66f049bdfe0,2025-07-21 06:45:00,Consumer Price Index (QoQ),HIGH,NZD
+c8a5c415-499f-43e1-ad70-ee6502f14250,2025-07-21 06:45:00,Consumer Price Index (YoY),HIGH,NZD
+3ee7f79a-efb2-423b-ae72-07227407e878,2025-07-22 09:30:00,RBA Meeting Minutes,HIGH,AUD
+eda2fc59-5f83-4868-bb97-75b4ff71407b,2025-07-22 16:00:00,ECB Bank Lending Survey,HIGH,EUR
+7d6cf9f4-e7f8-45ff-bb4f-ec3f23991644,2025-07-22 17:15:00,BoE's Governor Bailey speech,HIGH,GBP
+6bf63ae8-1667-47fc-af42-1c345434865e,2025-07-24 11:05:00,RBA Governor Bullock speech,HIGH,AUD
+0242b70b-0ae3-4250-9bcd-d4d0600e051b,2025-07-24 15:30:00,HCOB Composite PMI,HIGH,EUR
+94bf81ec-2c7e-4bc3-b1d0-690699cfb690,2025-07-24 15:30:00,HCOB Manufacturing PMI,HIGH,EUR
+f45c393a-55bb-4129-9ec7-988565ff3fd9,2025-07-24 15:30:00,HCOB Services PMI,HIGH,EUR
+b43ee007-29a3-4904-a3e3-932627c3e1b1,2025-07-24 16:00:00,SNB Chairman Schlegel speech,HIGH,CHF
+0c003845-763c-4691-9013-ead76233b111,2025-07-24 16:00:00,HCOB Composite PMI,HIGH,EUR
+425b4488-b7b8-43c3-96c6-c4b6879e5e86,2025-07-24 16:00:00,HCOB Manufacturing PMI,HIGH,EUR
+d02ceb11-1992-4371-aff7-50e03c1d869d,2025-07-24 16:00:00,HCOB Services PMI,HIGH,EUR
+89044ae7-e46c-4621-bd31-6c701ac2aea4,2025-07-24 16:30:00,S&P Global Composite PMI,HIGH,GBP
+8195e51b-782d-460e-9d3f-9ef2711bb6bb,2025-07-24 16:30:00,S&P Global Manufacturing PMI,HIGH,GBP
+28040c2b-d30a-4bf8-a4a3-08bb083e4718,2025-07-24 16:30:00,S&P Global Services PMI,HIGH,GBP
+49f5e86e-e7d8-4203-98b6-95a45f7f3d34,2025-07-24 20:15:00,ECB Main Refinancing Operations Rate,HIGH,EUR
+09036d17-fdc9-4b65-944c-52425ee20424,2025-07-24 20:15:00,ECB Monetary Policy Statement,HIGH,EUR
+66a2d43c-cb3c-4dad-87e5-1bfcdfa29422,2025-07-24 20:15:00,ECB Rate On Deposit Facility,HIGH,EUR
+9c919c4d-2806-439e-b5e7-fb02629fe000,2025-07-24 20:45:00,ECB Press Conference,HIGH,EUR
+838d97ef-2237-42de-8180-b5fee1480f4d,2025-07-24 21:45:00,S&P Global Manufacturing PMI,HIGH,USD
+dc066016-54a9-42e5-808f-cf04c23fd8a6,2025-07-24 21:45:00,S&P Global Services PMI,HIGH,USD
+587ba85e-89cd-473b-bb33-f02fff0f1c03,2025-07-25 07:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+0636edb5-2fdf-4425-8847-28f3c8026178,2025-07-25 07:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+d1b585c6-2106-4dd3-89b9-3354ed416725,2025-07-25 14:00:00,Retail Sales (MoM),HIGH,GBP
+1978a452-1bfb-4aba-b4b9-ddc249efab5e,2025-07-30 09:30:00,Consumer Price Index (QoQ),HIGH,AUD
+637a54a1-2c70-499d-85e5-e15af7ec7527,2025-07-30 09:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+6bd59cc9-9ca7-49b0-b8be-f2f02d88be2b,2025-07-30 09:30:00,RBA Trimmed Mean CPI (QoQ),HIGH,AUD
+c6769a7b-6c1a-4b9a-9ca6-b95be3076370,2025-07-30 09:30:00,RBA Trimmed Mean CPI (YoY),HIGH,AUD
+ef627910-b37a-4650-bb97-73b2469d472a,2025-07-30 14:00:00,Retail Sales (YoY),HIGH,EUR
+08df4ab9-3c75-48a4-8283-1d254a9ef789,2025-07-30 16:00:00,Gross Domestic Product (QoQ),HIGH,EUR
+1ec416fc-57ab-40ad-90ba-1c004281c734,2025-07-30 16:00:00,Gross Domestic Product (YoY),HIGH,EUR
+620d8db5-2d50-40ac-aab7-eaedab77c5df,2025-07-30 17:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR
+bfd59770-471f-494f-8039-8cf9a9427a8b,2025-07-30 17:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR
+d7ccc654-62d6-48d9-b5d5-37a6bfb51ef8,2025-07-30 20:15:00,ADP Employment Change,HIGH,USD
+fc0dd83c-dd5a-4f42-8a17-b554229ccaed,2025-07-30 20:30:00,Gross Domestic Product Annualized,HIGH,USD
+bcdad7a0-88ce-4ebb-a034-8d9351220133,2025-07-30 21:45:00,BoC Interest Rate Decision,HIGH,CAD
+12873696-48a1-4981-a5c0-52070cf83dc5,2025-07-30 21:45:00,BoC Monetary Policy Report,HIGH,CAD
+c5866a0b-9303-47dd-975d-dfe452dfe81f,2025-07-30 21:45:00,BoC Monetary Policy Statement,HIGH,CAD
+f6489c99-d807-45f4-9de8-02e77838c561,2025-07-30 22:30:00,BoC Press Conference,HIGH,CAD
+9921b73a-a8f0-4f38-b0a3-df8a7ca770a6,2025-07-31 02:00:00,Fed Interest Rate Decision,HIGH,USD
+0144a29f-d551-49bc-b3ce-090375f4ea25,2025-07-31 02:00:00,Fed Monetary Policy Statement,HIGH,USD
+37324485-69d1-4ef9-a7d4-2656f8c6795e,2025-07-31 02:30:00,FOMC Press Conference,HIGH,USD
+61137d0b-70b4-4ccc-ac9a-e639498f78d5,2025-07-31 09:30:00,Retail Sales s.a. (MoM),HIGH,AUD
+bf7c5b5f-08b9-4dc2-b956-c5b0b8da8b0d,2025-07-31 09:30:00,NBS Manufacturing PMI,HIGH,CNY
+dbc5c28c-57cd-4fe1-956b-64596b817757,2025-07-31 09:30:00,NBS Non-Manufacturing PMI,HIGH,CNY
+368d5d89-c27c-4984-913c-9b1194ab88f3,2025-07-31 10:57:00,BoJ Monetary Policy Statement,HIGH,JPY
+e169cd96-74af-4715-a95a-46c0563fd820,2025-07-31 10:57:19,BoJ Interest Rate Decision,HIGH,JPY
+fb7e4f8d-2db3-4556-a2b5-e4bd3ce6217e,2025-07-31 14:30:00,BoJ Press Conference,HIGH,JPY
+dccd9be2-1291-44c5-b8a4-85f83f80ad2e,2025-07-31 20:00:00,Consumer Price Index (MoM),HIGH,EUR
+0e289fa2-d99c-4e83-9736-2da1f99b0d9c,2025-07-31 20:00:00,Consumer Price Index (YoY),HIGH,EUR
+fe325c0c-5b28-40f4-bb3e-a13b8762091c,2025-07-31 20:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+f8601446-2c78-4f63-9865-f19eef7d9b03,2025-07-31 20:30:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD
+8d5d4b5c-c4c3-4fbb-a418-bf22e051ab62,2025-07-31 20:30:00,Core Personal Consumption Expenditures - Price Index (YoY),HIGH,USD
+ab120f49-d4a5-44a5-a5cc-90645404e898,2025-08-01 09:45:00,RatingDog Manufacturing PMI,HIGH,CNY
+a0e5def3-ef43-4ea8-8275-2d2a0dcf772f,2025-08-01 17:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+84e42757-be7e-42c3-bfba-18b1b39e0c23,2025-08-01 17:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+d00f5367-f2f5-4c0f-925f-63df501ecc66,2025-08-01 17:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+d0cecb7c-cadb-473c-9b8e-2f53d38f015c,2025-08-01 17:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+b6039381-9d79-4a67-b85a-a3e0b2f5407e,2025-08-01 20:30:00,Average Hourly Earnings (MoM),HIGH,USD
+ccd49402-12e4-4563-9a0c-15dc0ab1547c,2025-08-01 20:30:00,Average Hourly Earnings (YoY),HIGH,USD
+e1500448-3184-45cc-8949-04c0c6a8e1b1,2025-08-01 20:30:00,Nonfarm Payrolls,HIGH,USD
+8927f9bb-68b5-4353-a30a-e0a06fab90a2,2025-08-01 22:00:00,ISM Manufacturing PMI,HIGH,USD
+5549dede-ca20-4197-b0a9-8669e8cba5d6,2025-08-04 14:30:00,Consumer Price Index (YoY),HIGH,CHF
+d5424f9b-eaa0-4887-a1d9-1d99a947d5af,2025-08-05 09:45:00,RatingDog Services PMI,HIGH,CNY
+084beac7-d105-4077-a64d-c4fa3f6d404a,2025-08-05 22:00:00,ISM Services PMI,HIGH,USD
+b2e74ddc-7042-4378-9045-1073181b3455,2025-08-06 06:45:00,Employment Change,HIGH,NZD
+da45b590-c46b-4811-8ad1-60e6b60ab24e,2025-08-06 06:45:00,Unemployment Rate,HIGH,NZD
+be2c3e78-ba8d-4ccc-8450-bbd2f68d138f,2025-08-06 17:00:00,Retail Sales (YoY),HIGH,EUR
+fc1c5ef1-028e-4227-893a-de0d7825b00f,2025-08-07 09:30:00,Trade Balance (MoM),HIGH,AUD
+af072901-7daa-4347-82ac-574601ee71e5,2025-08-07 11:00:00,RBNZ Inflation Expectations (QoQ),HIGH,NZD
+c2cda0c5-712b-49e2-afc6-f51273aaa459,2025-08-07 19:00:00,BoE Interest Rate Decision,HIGH,GBP
+bd41e21d-a06a-43df-80e0-873c0e1a13fa,2025-08-07 19:00:00,BoE Minutes,HIGH,GBP
+607ff25f-ee17-48f3-8049-7e57cf80a905,2025-08-07 19:00:00,BoE Monetary Policy Report,HIGH,GBP
+50e8aad2-04f9-4918-899e-e0f013d3f897,2025-08-07 19:00:00,BoE Monetary Policy Summary,HIGH,GBP
+026dd2aa-2520-4cad-9f4a-e45b14bbe8a6,2025-08-07 19:00:00,BoE MPC Vote Rate Cut,HIGH,GBP
+7d1ecb91-e0a8-4f9e-9e6b-3364aa10baea,2025-08-07 19:00:00,BoE MPC Vote Rate Hike,HIGH,GBP
+944f9e31-5d89-4c7c-a306-a04505872b56,2025-08-07 19:00:00,BoE MPC Vote Rate Unchanged,HIGH,GBP
+513fa743-d8d9-4e6a-9c7f-1324f42ceda3,2025-08-07 19:30:00,BoE's Governor Bailey speech,HIGH,GBP
+93b28025-788e-4aae-8c8b-685cfd2b158e,2025-08-08 20:30:00,Net Change in Employment,HIGH,CAD
+a40b95c7-e1ce-432f-b221-77f6160234e4,2025-08-08 20:30:00,Unemployment Rate,HIGH,CAD
+f12e986e-8469-4dc5-8809-1c9d089d5136,2025-08-09 09:30:00,Consumer Price Index (YoY),HIGH,CNY
+4bd3f7e2-a184-46dc-88f9-980308576c89,2025-08-12 12:30:00,RBA Interest Rate Decision,HIGH,AUD
+66e1c8df-faa3-40ca-9729-7edb5dc05022,2025-08-12 12:30:00,RBA Monetary Policy Statement,HIGH,AUD
+bdf27653-ace5-427e-b5da-fc91aa662bc4,2025-08-12 12:30:00,RBA Rate Statement,HIGH,AUD
+6545160e-0e6a-4460-942a-ee6831cc64df,2025-08-12 13:30:00,RBA Press Conference,HIGH,AUD
+594ae45a-ea4c-4c9e-9985-b37db13a862e,2025-08-12 14:00:00,Claimant Count Change,HIGH,GBP
+843d3e91-768d-4057-a794-1b2f94831bfd,2025-08-12 14:00:00,Employment Change (3M),HIGH,GBP
+3c4887e5-6ae8-4b1b-a727-3d29eea010ff,2025-08-12 14:00:00,ILO Unemployment Rate (3M),HIGH,GBP
+d6572afd-59db-4ff4-82af-8422533cd8ac,2025-08-12 20:30:00,Consumer Price Index (MoM),HIGH,USD
+301cb172-0c41-45d2-aae6-45974fb5166e,2025-08-12 20:30:00,Consumer Price Index (YoY),HIGH,USD
+916aa4f6-6f62-456e-a415-b0d1f2992530,2025-08-12 20:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD
+b5d3f951-ce19-4c3a-bb57-ab341c1684d4,2025-08-12 20:30:00,Consumer Price Index ex Food & Energy (YoY),HIGH,USD
+5e959873-77e0-4d37-a0b3-6ce73ec089ee,2025-08-13 14:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+65936b88-b73b-4a4d-8680-bf8220fd94ad,2025-08-14 09:30:00,Employment Change s.a.,HIGH,AUD
+ac5a86ef-7836-4987-85dd-12b52abf7b10,2025-08-14 09:30:00,Unemployment Rate s.a.,HIGH,AUD
+5e1fa0ae-931e-4484-b1d4-653a694ff8fa,2025-08-14 14:00:00,Gross Domestic Product (QoQ),HIGH,GBP
+46d3c829-be7f-4f2c-a44a-ce3660b3c92b,2025-08-14 14:00:00,Gross Domestic Product (YoY),HIGH,GBP
+8c8f83c4-68ca-41c6-bd73-7ad2710b7aaf,2025-08-14 17:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR
+e063b1c4-09c9-4dd6-b192-d88e41964116,2025-08-14 17:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR
+94f8183a-0460-41eb-8cd9-f20a15667092,2025-08-14 20:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
+c2e36e3a-4a18-476d-b383-da598ef76531,2025-08-15 07:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+fba3c188-7700-4ad2-a621-ed0a4f420894,2025-08-15 10:00:00,Industrial Production (YoY),HIGH,CNY
+fe71b498-bd11-45b5-98cc-2512c05c3925,2025-08-15 10:00:00,Retail Sales (YoY),HIGH,CNY
+15b2e980-1c90-45d0-8511-e574bfb7bcb2,2025-08-15 20:30:00,Retail Sales (MoM),HIGH,USD
+0f26274f-013a-42fb-96a5-50169ce4f680,2025-08-15 20:30:00,Retail Sales Control Group,HIGH,USD
+190d792b-10e3-4b6d-95a4-a46f1c5141ba,2025-08-15 22:00:00,Michigan Consumer Sentiment Index,HIGH,USD
+8069c883-0af5-4c91-9155-9d708f8a1388,2025-08-16 03:30:00,Trump - Putin Meeting,HIGH,USD
+f334e365-d2cc-40aa-8e32-bdf4d19956da,2025-08-19 20:30:00,BoC Consumer Price Index Core (YoY),HIGH,CAD
+a1846168-d6f0-4da0-a163-e32ca7cf9e77,2025-08-19 20:30:00,Consumer Price Index (YoY),HIGH,CAD
+24b741e0-ed3a-4853-9cb6-59518c8b2dd8,2025-08-20 10:00:00,RBNZ Interest Rate Decision,HIGH,NZD
+c54edac0-5510-4c3c-95d9-51349e8ec6d6,2025-08-20 10:00:00,RBNZ Monetary Policy Review,HIGH,NZD
+e85b0369-ac52-44d3-9c5d-814bf0e80d48,2025-08-20 10:00:00,RBNZ Monetary Policy Statement,HIGH,NZD
+00c4b01b-9eb7-4114-a6c6-e5dbdc959db4,2025-08-20 11:00:00,RBNZ Press Conference,HIGH,NZD
+7db7ab60-1d70-4757-9047-2e079f8bcd22,2025-08-20 14:00:00,Consumer Price Index (MoM),HIGH,GBP
+63a14b8d-7625-443f-8be7-22a6f4fcea2d,2025-08-20 14:00:00,Consumer Price Index (YoY),HIGH,GBP
+84ab9c0a-1bb4-4360-a26b-5c0c0b75df4d,2025-08-20 14:00:00,Core Consumer Price Index (YoY),HIGH,GBP
+9c729b58-9570-4d20-8777-d9763b4cdd81,2025-08-20 15:10:00,ECB's President Lagarde speech,HIGH,EUR
+97b43544-14ac-4642-aa76-1b4afbabf711,2025-08-21 02:00:00,FOMC Minutes,HIGH,USD
+49eb3f04-51d7-4fa0-90f4-d136e3501049,2025-08-21 08:00:00,Jackson Hole Symposium,HIGH,USD
+18799400-d1ef-4fe4-903d-dc6dc2fc80ea,2025-08-21 15:30:00,HCOB Composite PMI,HIGH,EUR
+25a4d959-a26c-4252-9d29-fd00df21293f,2025-08-21 15:30:00,HCOB Manufacturing PMI,HIGH,EUR
+55bbaa5a-1215-4b71-8812-512f19234eed,2025-08-21 15:30:00,HCOB Services PMI,HIGH,EUR
+09c5b6f3-2953-4987-852c-82da43dd29d8,2025-08-21 16:00:00,HCOB Composite PMI,HIGH,EUR
+df25ee2e-0dd2-4653-90cf-6ac07841c9fa,2025-08-21 16:00:00,HCOB Manufacturing PMI,HIGH,EUR
+3bcb38a0-7813-439c-ae3e-b101a7fb1e44,2025-08-21 16:00:00,HCOB Services PMI,HIGH,EUR
+5f553815-3293-47a5-95c1-15a3fa8b1d49,2025-08-21 16:30:00,S&P Global Composite PMI,HIGH,GBP
+bd78a604-babd-42dd-a730-ab50d8937a18,2025-08-21 16:30:00,S&P Global Manufacturing PMI,HIGH,GBP
+0f54aa76-7acc-45d5-b5e0-42fda69dad99,2025-08-21 16:30:00,S&P Global Services PMI,HIGH,GBP
+f2b82b49-fbaf-4091-a800-e911fad5999d,2025-08-21 21:45:00,S&P Global Manufacturing PMI,HIGH,USD
+412d4016-2503-457b-8f44-4da11af3e3cc,2025-08-21 21:45:00,S&P Global Services PMI,HIGH,USD
+ec01f524-7435-47c9-a535-b55f2d98efad,2025-08-22 08:00:00,Jackson Hole Symposium,HIGH,USD
+b35b11bb-93dd-43c7-a055-9da71164cbc0,2025-08-22 22:00:00,Fed's Chair Powell speech,HIGH,USD
+ff61bfef-c474-4e04-876c-54c7ddfd4ac8,2025-08-23 08:00:00,Jackson Hole Symposium,HIGH,USD
+7071df19-b364-4bc8-9f37-963159201375,2025-08-24 00:25:00,ECB's President Lagarde speech,HIGH,EUR
+e0cdbe4b-0aaa-4a9e-8c05-3cc85a480fcc,2025-08-24 00:25:00,BoJ Governor Ueda speech,HIGH,JPY
+36d3441d-fa55-483c-af81-8948a34a1baa,2025-08-24 00:25:00,BoE's Governor Bailey speech,HIGH,GBP
+d0b3aceb-175a-468a-af4c-6b45d93adf7d,2025-08-25 06:45:00,Retail Sales (QoQ),HIGH,NZD
+53163318-daae-43e0-a4b2-37a44231d471,2025-08-26 09:30:00,RBA Meeting Minutes,HIGH,AUD
+ad778efd-f1cd-4613-84e2-fa438dc88417,2025-08-27 02:45:00,BoC's Governor Macklem speech,HIGH,CAD
+33896cb7-79d8-499d-a582-97b6cdfda32d,2025-08-27 09:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+7cf032ba-4f93-4f72-9d81-69afdcacf5c2,2025-08-28 15:00:00,Gross Domestic Product (QoQ),HIGH,CHF
+dc7dce08-d168-4b19-aabb-6eede923ddb0,2025-08-28 20:30:00,Gross Domestic Product Annualized,HIGH,USD
+74df0e63-c889-4cd8-b3ad-a0966244e7ae,2025-08-29 07:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+09b0400a-dff0-4af6-92a0-3bf2e3dc837f,2025-08-29 07:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+d6a3b590-1fa7-4173-99e9-1fa23098e567,2025-08-29 14:00:00,Retail Sales (YoY),HIGH,EUR
+b61fc58f-0f32-4538-81db-d73864482750,2025-08-29 20:00:00,Consumer Price Index (MoM),HIGH,EUR
+f0843e7b-9c42-4835-b5de-a633e4fa9841,2025-08-29 20:00:00,Consumer Price Index (YoY),HIGH,EUR
+e6350d39-ef33-4b20-960c-9ac06c05ca95,2025-08-29 20:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+3868c832-8131-4148-93bd-20e0a8d83654,2025-08-29 20:30:00,Gross Domestic Product Annualized,HIGH,CAD
+c345375f-d11e-4cad-a00e-b570c50a648f,2025-08-29 20:30:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD
+c51d4b18-ca34-4444-8d5f-054a9a5ca36d,2025-08-29 20:30:00,Core Personal Consumption Expenditures - Price Index (YoY),HIGH,USD
+cce91cef-5d25-497f-a723-b6683b252741,2025-08-31 09:30:00,NBS Manufacturing PMI,HIGH,CNY
+2f2b1c51-5307-4cf0-b425-efedd5c18961,2025-08-31 09:30:00,NBS Non-Manufacturing PMI,HIGH,CNY
+063cbedb-8771-46fc-a865-608fb65d68e6,2025-09-01 09:45:00,RatingDog Manufacturing PMI,HIGH,CNY
+b1df5b52-bbb2-4423-8dd2-bbb31bf8f9d8,2025-09-02 01:30:00,ECB's President Lagarde speech,HIGH,EUR
+51ec6b2f-633b-4440-b197-f8e6f5fdfa69,2025-09-02 17:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+b4249e9f-0d02-4487-a947-215dfa0a1a8c,2025-09-02 17:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+79da1c94-8a6a-418b-ab07-bd7ddd0d49d7,2025-09-02 17:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
+17926da1-56c8-40fb-8d64-e811449747f2,2025-09-02 17:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+065edda3-acf6-4116-bd64-edd3f5e1b9a1,2025-09-02 22:00:00,ISM Manufacturing PMI,HIGH,USD
+b6a98c5f-8e88-4255-a290-0b156d9511f7,2025-09-03 02:00:00,President Trump speech,HIGH,USD
+d7d975a0-ced8-4d5c-afac-ea0f6ce636d7,2025-09-03 09:30:00,Gross Domestic Product (QoQ),HIGH,AUD
+792fbd55-ac67-4e41-b989-7b71eefece17,2025-09-03 09:45:00,RatingDog Services PMI,HIGH,CNY
+f1bd7253-07a5-4501-b837-c9e9ae1c05c0,2025-09-03 14:00:00,RBA Governor Bullock speech,HIGH,AUD
+76a58bd8-bd3f-43f6-8c44-efa39dbbd0c6,2025-09-03 15:30:00,ECB's President Lagarde speech,HIGH,EUR
+513fb973-70c8-443f-a71e-59e235c0138c,2025-09-03 21:30:00,BoE's Governor Bailey speech,HIGH,GBP
+b0fc4650-0b72-4065-b103-1ced80637b18,2025-09-04 09:30:00,Trade Balance (MoM),HIGH,AUD
+cbacae70-f0a5-4d90-9973-80dffbc701e5,2025-09-04 14:30:00,Consumer Price Index (YoY),HIGH,CHF
+1034f12e-19ca-4f7e-ace7-1cefabf6740a,2025-09-04 17:00:00,Retail Sales (YoY),HIGH,EUR
+95fb6a14-de35-4739-b3d9-154801b24a13,2025-09-04 20:15:00,ADP Employment Change,HIGH,USD
+90cda190-ed8a-4538-bdd0-3e3c075929a4,2025-09-04 22:00:00,ISM Services PMI,HIGH,USD
+e9e8f1f0-8f29-4efe-ba3d-6ddb493c3369,2025-09-05 14:00:00,Retail Sales (MoM),HIGH,GBP
+4c710599-815b-41ad-891e-cba797167318,2025-09-05 17:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR
+3f79a59d-6163-4e16-aa13-c1c253155922,2025-09-05 17:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR
+d115030b-c7fb-4fcd-94d5-ea6148a5f188,2025-09-05 20:30:00,Net Change in Employment,HIGH,CAD
+c8f1e1f3-aebc-4e3b-a276-fc27a1111420,2025-09-05 20:30:00,Unemployment Rate,HIGH,CAD
+c2d08b4e-b4bd-4343-b9f4-7afc777e8f20,2025-09-05 20:30:00,Average Hourly Earnings (MoM),HIGH,USD
+e0905c18-3bc4-4db1-b589-4501f84e76c7,2025-09-05 20:30:00,Average Hourly Earnings (YoY),HIGH,USD
+eb049629-f7b2-4d7b-87a2-f06e75cd6af4,2025-09-05 20:30:00,Nonfarm Payrolls,HIGH,USD
+00275c68-54f7-4b22-b6db-1e839e3129dc,2025-09-08 07:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+89c2dfb9-1128-40d9-b829-31c0248fff5b,2025-09-08 21:00:00,No-confidence motion against French PM,HIGH,EUR
+e8b9f489-b219-4b7e-aa5f-44d30531d0a2,2025-09-09 22:00:00,Nonfarm Payrolls Benchmark Revision,HIGH,USD
+49f15fa2-fb41-4305-a28f-db5ca7051604,2025-09-10 09:30:00,Consumer Price Index (YoY),HIGH,CNY
+20f0124e-7f88-4edd-9b9f-2bb17ba68b19,2025-09-10 19:45:00,SNB Chairman Schlegel speech,HIGH,CHF
+a35540f4-f96e-4da8-b41f-a7501311026f,2025-09-10 20:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
+cfe7eb0b-e174-4daf-935b-3ada479b0f33,2025-09-11 07:15:00,RBNZ's Governor Hawkesby speech,HIGH,NZD
+cebff90b-6abc-4ef3-91cf-ee9cca50144b,2025-09-11 20:15:00,ECB Main Refinancing Operations Rate,HIGH,EUR
+ae6cd803-f04f-4a44-99b3-9257b787f8dd,2025-09-11 20:15:00,ECB Monetary Policy Statement,HIGH,EUR
+b1167422-f231-45ea-ac03-c3b29954cf4a,2025-09-11 20:15:00,ECB Rate On Deposit Facility,HIGH,EUR
+f64a50f1-dfeb-4088-a129-9805b282a258,2025-09-11 20:30:00,Consumer Price Index (MoM),HIGH,USD
+293d9b9f-b8c2-4f1c-b98b-de99421b6ad1,2025-09-11 20:30:00,Consumer Price Index (YoY),HIGH,USD
+e749b779-1a01-4f8a-b170-ca0469a4c58d,2025-09-11 20:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD
+e29eeaa2-1bb8-43f5-91a4-dc174cda8050,2025-09-11 20:30:00,Consumer Price Index ex Food & Energy (YoY),HIGH,USD
+8e09d493-d44e-4337-9669-439c05fab20d,2025-09-11 20:45:00,ECB Press Conference,HIGH,EUR
+f9e60400-5609-40ba-a7ff-c9b70eabd88d,2025-09-12 14:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
+443aba1b-fce8-4ee3-af6d-4b32b7df1d3a,2025-09-12 22:00:00,Michigan Consumer Sentiment Index,HIGH,USD
+5a806d8f-6d2a-4869-869d-cbef56216060,2025-09-15 10:00:00,Industrial Production (YoY),HIGH,CNY
+d8fb73b9-cb61-44df-a949-5378da7c1931,2025-09-15 10:00:00,Retail Sales (YoY),HIGH,CNY
+09e3d90f-55c5-4cc7-8d25-081eb5bf4100,2025-09-16 02:10:00,ECB's President Lagarde speech,HIGH,EUR
+35405ea9-2cab-42f5-91d9-f2e7ad9c51e8,2025-09-16 14:00:00,Claimant Count Change,HIGH,GBP
+60bdb87e-7499-4cc2-bfc7-d7c22b0e419a,2025-09-16 14:00:00,Employment Change (3M),HIGH,GBP
+a43c7e69-6e91-49a7-bade-77bb90ba6286,2025-09-16 14:00:00,ILO Unemployment Rate (3M),HIGH,GBP
+a89e0918-3cfa-4df6-96b3-bb35a3d6126b,2025-09-16 20:30:00,BoC Consumer Price Index Core (YoY),HIGH,CAD
+cd5bdb31-6b6c-4bd7-977b-456f4d5bbacb,2025-09-16 20:30:00,Consumer Price Index (YoY),HIGH,CAD
+53be52dd-86da-4d02-8da0-edaf38144133,2025-09-16 20:30:00,Retail Sales (MoM),HIGH,USD
+1dc49765-46f1-4640-bb46-7d6eef6fdd0f,2025-09-16 20:30:00,Retail Sales Control Group,HIGH,USD
+6de2a555-c9ff-4170-8eee-55081d89441e,2025-09-17 14:00:00,Consumer Price Index (MoM),HIGH,GBP
+1505e2d4-9b92-41d1-853a-9046ac3958af,2025-09-17 14:00:00,Consumer Price Index (YoY),HIGH,GBP
+623025c0-b74e-459e-9b10-56558c7c857d,2025-09-17 14:00:00,Core Consumer Price Index (YoY),HIGH,GBP
+03761afa-a205-4975-9c9a-f05cd1d423a5,2025-09-17 15:30:00,ECB's President Lagarde speech,HIGH,EUR
+ad22642d-eb94-4758-8927-c98c7ff4a0b5,2025-09-17 21:45:00,BoC Interest Rate Decision,HIGH,CAD
+51413c0a-6640-4df3-baaa-70298f2a73e0,2025-09-17 21:45:00,BoC Monetary Policy Statement,HIGH,CAD
+41db92a5-59e7-411c-8922-8420c1a9f4dd,2025-09-17 22:30:00,BoC Press Conference,HIGH,CAD
+fd6b9107-32ec-42d0-8c40-27f48ff65b81,2025-09-18 02:00:00,Fed Interest Rate Decision,HIGH,USD
+986c01ff-940b-4b6e-84a3-d645542af6ce,2025-09-18 02:00:00,Fed Monetary Policy Statement,HIGH,USD
+03c44fcf-fad6-4397-933a-f5df4d0b4d80,2025-09-18 02:00:00,FOMC Economic Projections,HIGH,USD
+8397569f-6ed1-4db8-b2c5-38b5835b8531,2025-09-18 02:00:00,Interest Rate Projections - 1st year,HIGH,USD
+d434fbe7-11ca-4694-afa8-3c2dd1b75ae7,2025-09-18 02:00:00,Interest Rate Projections - 2nd year,HIGH,USD
+d5e197dc-ac8e-469f-af72-da6a15b52df6,2025-09-18 02:00:00,Interest Rate Projections - 3rd year,HIGH,USD
+9ed9b74c-bc12-4a47-af9e-3e730e15f8a0,2025-09-18 02:00:00,Interest Rate Projections - Current,HIGH,USD
+2d196b2d-a368-45d8-8857-a33d9f4e8ba1,2025-09-18 02:00:00,Interest Rate Projections - Longer,HIGH,USD
+7cd0fa75-bb0c-46a9-8bab-613d0cc2c6f0,2025-09-18 02:30:00,FOMC Press Conference,HIGH,USD
+cff101be-6417-42bf-a09e-687a122fa69f,2025-09-18 06:45:00,Gross Domestic Product (QoQ),HIGH,NZD
+8498564e-b9e2-4247-84e5-d1eed1064cf9,2025-09-18 06:45:00,Gross Domestic Product (YoY),HIGH,NZD
+80af1dfa-25f3-42a9-a972-273fc0c548c2,2025-09-18 09:30:00,Employment Change s.a.,HIGH,AUD
+6f90f258-6f71-41aa-89f6-adc65ee01f2d,2025-09-18 09:30:00,Unemployment Rate s.a.,HIGH,AUD
+e38cc2c8-73ef-4239-afa4-f1e7442732af,2025-09-18 15:10:00,ECB's President Lagarde speech,HIGH,EUR
+721f1c2b-31d5-42be-af71-f47d91d791a8,2025-09-18 19:00:00,BoE Interest Rate Decision,HIGH,GBP
+05d1f893-30a6-43af-9db5-4ce5d9f0dda1,2025-09-18 19:00:00,BoE Minutes,HIGH,GBP
+c573b789-2f32-4eca-881f-d166a6460609,2025-09-18 19:00:00,BoE Monetary Policy Summary,HIGH,GBP
+10b8567a-5daa-4751-836b-08baf9227238,2025-09-18 19:00:00,BoE MPC Vote Rate Cut,HIGH,GBP
+d388cf87-3cae-47a4-a907-165c06234ca0,2025-09-18 19:00:00,BoE MPC Vote Rate Hike,HIGH,GBP
+38e002ff-9415-4276-8dae-456d23638534,2025-09-18 19:00:00,BoE MPC Vote Rate Unchanged,HIGH,GBP
+1e17e5b3-278f-4287-bf7d-95223cadb555,2025-09-19 11:00:00,BoJ Monetary Policy Statement,HIGH,JPY
+f70ac1fc-a643-4eac-bb94-d36b7aa0a5b3,2025-09-19 11:47:32,BoJ Interest Rate Decision,HIGH,JPY
+811c6506-0762-4512-b0b2-414fbc235f52,2025-09-19 14:00:00,Retail Sales (MoM),HIGH,GBP
+e3ed0054-cc84-4079-94ac-902781028887,2025-09-19 14:30:00,BoJ Press Conference,HIGH,JPY
+46c8bb33-f2d7-4d04-a01a-3a70b37f2158,2025-09-22 09:00:00,RBA Governor Bullock speech,HIGH,AUD
+96d45746-ed77-495b-ba97-25de7a4bf7f7,2025-09-23 02:00:00,BoE's Governor Bailey speech,HIGH,GBP
+f528bf6a-c217-4bc8-af87-dfbbd97a1c6c,2025-09-23 15:30:00,HCOB Composite PMI,HIGH,EUR
+ce742910-7755-47f4-aedb-35e8ce8e608d,2025-09-23 15:30:00,HCOB Manufacturing PMI,HIGH,EUR
+c5d66451-bf86-42a6-897f-c64e1b51be4a,2025-09-23 15:30:00,HCOB Services PMI,HIGH,EUR
+65c900d6-de1b-4d55-8b90-1ef43a3ad457,2025-09-23 16:00:00,HCOB Composite PMI,HIGH,EUR
+ca16f064-6ebf-4717-873a-f1f95c656ff6,2025-09-23 16:00:00,HCOB Manufacturing PMI,HIGH,EUR
+33d69ad9-c2bb-4ecb-89a3-4272b74e5505,2025-09-23 16:00:00,HCOB Services PMI,HIGH,EUR
+6c06ff72-dd75-4ed9-b33f-43833f877952,2025-09-23 16:30:00,S&P Global Composite PMI,HIGH,GBP
+e09efb28-abb4-4308-8168-581cbe0580b7,2025-09-23 16:30:00,S&P Global Manufacturing PMI,HIGH,GBP
+12df1216-be2c-4f7a-9730-383daacd08b0,2025-09-23 16:30:00,S&P Global Services PMI,HIGH,GBP
+515f7394-87a8-41c1-bea8-ba48c657fa13,2025-09-23 21:45:00,S&P Global Manufacturing PMI,HIGH,USD
+99dcb9e0-60e3-4273-b885-e4c15464aca7,2025-09-23 21:45:00,S&P Global Services PMI,HIGH,USD
+a7f1de1c-a2d2-422b-99bc-6b89b0b6ffdc,2025-09-24 00:35:00,Fed's Chair Powell speech,HIGH,USD
+43867411-041d-4a2d-bed2-b5761669a635,2025-09-24 02:30:00,BoC's Governor Macklem speech,HIGH,CAD
+bcadde04-ff8d-48f0-a1de-7e79ce26c880,2025-09-24 09:30:00,Monthly Consumer Price Index (YoY),HIGH,AUD
+bdf0f407-c302-439f-8157-b2af5d42668f,2025-09-24 21:50:00,BoE's Governor Bailey speech,HIGH,GBP
+ede2dfb1-0d91-4e6e-b875-9a74bfcab309,2025-09-25 15:30:00,SNB Interest Rate Decision,HIGH,CHF
+39b91337-222a-4132-b7df-b44562b9940b,2025-09-25 15:30:00,SNB Monetary Policy Assessment,HIGH,CHF
+2fa53c60-afae-4dd5-8519-24f490a5a0ad,2025-09-25 16:00:00,SNB Press Conference,HIGH,CHF
+22763d70-3198-44c4-92f5-da26a37ec2ac,2025-09-25 20:30:00,Gross Domestic Product Annualized,HIGH,USD
+2869a447-eb64-4d38-94ea-ff4609d2120a,2025-09-26 07:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+5100f6f8-8e68-40c8-a3bf-5cd056b9def0,2025-09-26 07:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+b8225b11-9169-4534-8384-5abecc9be103,2025-09-26 20:30:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD
+5d82bf81-1d17-411e-8213-1178a00ad414,2025-09-26 20:30:00,Core Personal Consumption Expenditures - Price Index (YoY),HIGH,USD
